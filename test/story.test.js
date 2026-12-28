@@ -6,7 +6,7 @@ import { test } from 'node:test';
 import { SCENES } from '../content/scenes.js';
 import { SIDES, showing } from '../src/die.js';
 import { Story } from '../src/story.js';
-import { at, drawing } from '../src/tracks.js';
+import { at, castAt, drawing } from '../src/tracks.js';
 
 /** Runs the film until it's over, or until `done` says so. `answer` is asked at every open cue. */
 function run(story, answer, done = () => false) {
@@ -90,6 +90,16 @@ test('tracks go where they say', () => {
   assert.equal(at(undefined, 3, 7), 7);
   assert.equal(drawing({ loop: [4, 5, 6], every: 0.1 }, 0.45), 5);
   assert.equal(drawing([[0, 1], [1, 2]], 1), 2); // prettier-ignore
+});
+
+test('the die on the table is the die that was rolled, and the cat has better luck', () => {
+  const { beats } = SCENES.find((scene) => scene.id === 'roll');
+  const onTheTable = (id, t) => castAt(beats[id], t).find((one) => one.lies)?.lies;
+  assert.equal(onTheTable('thrown', 4), 1);
+  assert.equal(onTheTable('silence', 1), 1);
+  assert.equal(onTheTable('cheer', 1), 1);
+  assert.equal(onTheTable('catdie', 1), 20);
+  assert.equal(onTheTable('catdie', 3), undefined); // it's under the cat
 });
 
 test('the die is honest: twenty numbers, opposite sides make 21, and it can show each of them', () => {

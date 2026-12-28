@@ -5,6 +5,8 @@
 const FLOOR = 940;
 const lord = (draw, x, more = {}) => ({ sheet: 'trip', draw, x, y: FLOOR, s: 0.88, floor: FLOOR - 4, ...more }); // prettier-ignore
 const everybody = (sheet, more = {}) => ({ sheet, draw: 0, x: 768, y: 1024, ...more });
+/** The die on the kitchen table, over the one in the drawing: it has to be the same die that has just rolled. */
+const onTheTable = (lies, more = {}) => ({ die: true, lies, x: 744, y: 866, r: 140, ...more });
 const HOVER = 800;
 /** Everything that she has borrowed since the beginning. `sheet, draw, size, x, moment`. */
 const LOOT = [
@@ -50,7 +52,7 @@ export const ROLL = {
       held: true,
       roll: [[0, 0.001], [2.9, 1]],
       camera: { x: 768, y: 330, zoom: 1.55 }, // the die on the table would give it away
-      cast: [everybody('dread')],
+      cast: [everybody('dread'), onTheTable(1)],
       sounds: [[0, 'hup'], [0.4, 'dice'], [1.1, 'dice'], [1.9, 'dice'], [3, 'ting']],
       faces: [[0.2, 'lean', 2.6], [3, 'mortified', 1.6]],
       tells: [[0.1, 'thrown'], [2.9, 'itsaone']],
@@ -61,7 +63,7 @@ export const ROLL = {
       then: 'stride',
       music: null,
       camera: { x: 768, y: [[0, 512], [4, 560, 'both']], zoom: [[0, 1], [4, 1.18, 'both']] },
-      cast: [everybody('dread')],
+      cast: [everybody('dread'), onTheTable(1)],
       sounds: [[0.6, 'hold'], [3.4, 'mrr']],
       faces: [[0, 'mortified', 2], [2.2, 'blink', 0.2], [2.5, 'mortified', 1.8]],
       tells: [[0.1, 'silence']],
@@ -147,7 +149,7 @@ export const ROLL = {
       place: 'kitchen',
       for: 5,
       camera: { x: 768, y: [[0, 420], [4, 512, 'both']], zoom: [[0, 1.3], [4, 1, 'both']] },
-      cast: [everybody('triumphant', { sy: [[0, 0.97], [0.2, 1.02, 'out'], [0.5, 1, 'both'], [0.8, 1.02, 'both'], [1.1, 1, 'both'], [1.4, 1.02, 'both'], [1.7, 1, 'both'], [2.2, 1.015, 'both'], [2.7, 1, 'both'], [3.4, 1.01, 'both'], [4, 1, 'both']] })],
+      cast: [everybody('triumphant', { sy: [[0, 0.97], [0.2, 1.02, 'out'], [0.5, 1, 'both'], [0.8, 1.02, 'both'], [1.1, 1, 'both'], [1.4, 1.02, 'both'], [1.7, 1, 'both'], [2.2, 1.015, 'both'], [2.7, 1, 'both'], [3.4, 1.01, 'both'], [4, 1, 'both']] }), onTheTable(1, { y: 850, r: 118 })],
       fade: [[4.5, 0], [5, 1]],
       sounds: [[0, 'cheers'], [1, 'cheers'], [1.6, 'laughter'], [2.4, 'ROAR'], [3, 'laughter']],
       faces: [[0.2, 'cheer', 2.6], [3, 'touched', 2]],
@@ -161,6 +163,7 @@ export const ROLL = {
       cast: [
         everybody('dare', { show: [0, 0.7] }),
         everybody('dread', { show: [0.7, 1.5] }),
+        onTheTable(20, { show: [0.7, 1.5] }), // nobody will ever know: the cat is on its way
         everybody('party', { show: [1.5, 99], sy: [[1.5, 0.985], [1.7, 1]] }),
       ],
       sounds: [[0.6, 'gasp'], [0.7, 'dice'], [1.5, 'mrr'], [1.8, 'fwoomp'], [2.3, 'purr'], [3.4, 'laughter']],

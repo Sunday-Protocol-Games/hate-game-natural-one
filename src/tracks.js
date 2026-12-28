@@ -40,6 +40,10 @@ export function castAt(beat, t) {
   const seen = [];
   for (const one of beat.cast) {
     if (one.show && (t < one.show[0] || t >= one.show[1])) continue;
+    if (one.lies) {
+      seen.push({ die: true, lies: one.lies, x: one.x, y: one.y, r: one.r });
+      continue;
+    }
     if (one.die) {
       const r = at(one.r, t);
       seen.push({ die: true, x: one.x, y: at(one.y, t) - r, r, rolled: at(one.y, t) });

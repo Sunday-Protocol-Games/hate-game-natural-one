@@ -25,8 +25,9 @@ Every picture was made on 2026-12-27 with OpenAI's image tool, through the Codex
   - `watcher-tap`: the one in the glass, one finger out, the others folded.
   - `sheet`: the drawing on the character sheet is Lord Somebody's own idea of himself. No writing on it.
   - `counter`, `ramp`, `sketch`, `chapel`, `room`: paintings, with nobody in them.
-  - `dread`'s die has a 1, which `tools/cut.py` writes on it.
+  - `dread`'s painted die is wrong (its sides don't meet as a die's do, and it has no numerals), so the film puts its own over it: `onTheTable` in `content/scenes/roll.js`.
 - `watcher-pen`: the last three of `watcher-end` had the pen on the outside of his knuckles. Now the hand is round it, and the thumb is on the button.
+- The dice in `dare`, `table`, `quarrel` and `company-whole` came without numerals. `tools/cut.py` lays them flat on their sides, next to each other as on the film's own die, and gives the white dice a third pip where two sides that touch both had 2.
 - `four` and the small die on `table` have numerals, which `tools/cut.py` writes on them in the signs' own letters. They stand as they do on such dice: the number at the point is the one that counts.
 - `bricks`, `firewalk`, `bricked`: the bricks are of no make. No writing on them.
 - `crunch`: a little green had got into the cloak's lining in the third drawing. `tools/cut.py` makes it orange again.

@@ -111,13 +111,14 @@ export function drawDie(ctx, x, y, r, m) {
     ctx.strokeStyle = 'rgb(8 16 16 / 0.8)';
     ctx.lineWidth = 0.012;
     cracks(ctx, side.number);
-    ctx.font = '0.44px "Bowlby One"';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     ctx.lineWidth = 0.05;
     ctx.strokeStyle = '#0c1512';
     ctx.fillStyle = shine > 0.25 ? '#f2ae2e' : '#a8691b';
     const text = side.number === 6 || side.number === 9 ? `${side.number}.` : `${side.number}`;
+    // A side is a triangle, so what is wider has to be smaller, or its ends go under the gold.
+    ctx.font = `${text.length > 1 ? 0.32 : 0.44}px "Bowlby One"`;
     ctx.strokeText(text, 0, 0.06);
     ctx.fillText(text, 0, 0.06);
     ctx.restore();

@@ -100,6 +100,7 @@ def sheet(name):
         dots[soda, 1], dots[soda, 2] = b[soda], g[soda]
     if name in WHITE:
         dots[..., 1] = np.minimum(dots[..., 1], dots[..., 0])
+    dots = dice(name, dots)
     height, width = dots.shape[:2]
     # A drawing may reach over the edge of its cell, so each blob of ink goes to the cell its middle is in, whole.
     blobs, count = ndimage.label(dots[..., 3] > 40, np.ones((3, 3)))
@@ -142,10 +143,6 @@ def sheet(name):
                 part[..., i] = np.clip(part[..., i] * (1 - deep) + to * deep, 0, 255)
         if name == "four":
             numbers(part, left, top, width)
-        if name == "dread":  # what they are all looking at
-            face, one = Image.fromarray(part), number("1", 62, 0)
-            face.alpha_composite(one, (745 - left - 93, 862 - top - 93))
-            part = np.asarray(face).copy()
         if (by := LONGER.get(name, 0)) < 0:
             more = np.asarray(Image.fromarray(part[2:6]).resize((part.shape[1], -by)))
             part, top = np.concatenate([more, part[2:]]), top + by + 2
@@ -181,7 +178,7 @@ def company(frames):
     the floor. This puts all four of them behind its table and in front of its chairs."""
     size, peg = (1024, 1024), (507, 525)
     picture = Image.open(FROM / "company-whole.png").convert("RGB")
-    whole = ungreen(picture)
+    whole = dice("company-whole", ungreen(picture))
     # Nothing in it is green, so what is dark green is the shadow on the floor.
     r, g, b = (np.asarray(picture).astype(int)[..., i] for i in range(3))
     shadow = (g > r + 40) & (g > b + 40) & (g < 200)
@@ -235,6 +232,60 @@ def number(what, size, turn):
     font = ImageFont.truetype(io.BytesIO(LETTERS), size)
     ImageDraw.Draw(picture).text((size * 1.5, size * 1.5), what, "#fff8dc", font, "mm", stroke_width=max(1, size // 14), stroke_fill="#0a1560")
     return picture.rotate(turn, Image.BICUBIC)
+
+
+# The painted dice came without numerals, and one of the white ones had two sides with 2. Of each side: its numeral, and its
+# three corners, first the one that the numeral's head points to. Which number is next to which is as in `src/die.js`.
+GOLD, CREAM = ("#f2ae2e", "#0c1512"), ("#ffe9c4", "#5a0a08")
+DICE = {
+    "dare": (GOLD, [(20, (792, 12), (843, 84), (733, 100)), (18, (792, 12), (733, 100), (695, 50)), (14, (792, 12), (867, 65), (843, 84)),
+                    (8, (843, 84), (783, 188), (733, 100)), (10, (733, 100), (783, 188), (683, 128)), (12, (843, 84), (876, 150), (783, 188)),
+                    (6, (733, 100), (683, 128), (695, 50)), (2, (843, 84), (867, 65), (876, 150))]),
+    "table": (GOLD, [(20, (122, 522), (163, 550), (113, 562)), (18, (122, 522), (113, 562), (80, 555)), (8, (163, 550), (148, 606), (113, 562)),
+                     (6, (113, 562), (89, 606), (80, 555)), (10, (113, 562), (148, 606), (89, 606)), (12, (163, 550), (178, 590), (148, 606))]),
+    "quarrel": (CREAM, [(7, (429, 782), (448, 814), (410, 814)), (7, (1188, 783), (1207, 815), (1169, 815)), (4, (520, 206), (533, 241), (497, 235))]),
+    "company-whole": (CREAM, [(7, (712, 525), (731, 557), (693, 557))]),
+}
+SPOTS = {"quarrel": [(362, 811, 3), (1118, 812, 3)], "company-whole": [(657, 561, 3)]}  # sheet: (x, y) of the third pip on the left side of a white die, and how large
+
+
+def on_side(what, corners, colors, size):
+    """A numeral laid flat on a side of a die, in a picture of this size."""
+    text = f"{what}." if what in (6, 9) else str(what)
+    wide = 400  # the side as it is when it faces us, its head at the top
+    flat = Image.new("RGBA", (wide, wide))
+    font = ImageFont.truetype(io.BytesIO(LETTERS), round(wide * (0.42 if len(text) == 1 else 0.31)))
+    ImageDraw.Draw(flat).text((wide / 2, wide * 0.6), text, colors[0], font, "mm", stroke_width=10, stroke_fill=colors[1])
+    here = np.array([(wide / 2, 0, 1), (wide, wide * 0.866, 1), (0, wide * 0.866, 1)], float)
+    there = np.array([(x * 4, y * 4, 1) for x, y in corners], float)
+    back = np.linalg.solve(there, here)  # from the picture's dots to the side's
+    left, top = (min(c[i] for c in corners) - 2 for i in (0, 1))
+    box = [max(c[i] for c in corners) + 2 - o for i, o in ((0, left), (1, top))]
+    move = np.array([(1, 0, 0), (0, 1, 0), (left * 4, top * 4, 1)], float) @ back
+    one = flat.transform((box[0] * 4, box[1] * 4), Image.AFFINE, tuple(move[:, 0]) + tuple(move[:, 1]), Image.BICUBIC)
+    whole = Image.new("RGBA", size)
+    whole.paste(one.resize(box, Image.LANCZOS), (left, top))
+    return whole
+
+
+def dice(name, dots):
+    """Writes on a sheet's dice what the painter left out. The gold edges, the light on the stone and his fingers stay on top."""
+    if name not in DICE and name not in SPOTS:
+        return dots
+    picture = Image.fromarray(dots)
+    if name in DICE:
+        colors, sides = DICE[name]
+        light = dots[..., :3].max(2).astype(np.float32)
+        for what, *corners in sides:
+            one = np.asarray(on_side(what, corners, colors, picture.size)).copy()
+            if colors is GOLD and (name, what) != ("dare", 18):  # that one is under the shine, and has to be on top of it
+                one[..., 3] = (one[..., 3] * np.clip((215 - light) / 40, 0, 1)).astype(np.uint8)
+            picture.alpha_composite(Image.fromarray(one))
+    for x, y, r in SPOTS.get(name, []):
+        spot = Image.new("RGBA", (80, 80))
+        ImageDraw.Draw(spot).ellipse((40 - r * 6.4, 40 - r * 8, 40 + r * 6.4, 40 + r * 8), fill="#1d130c")
+        picture.alpha_composite(spot.resize((10, 10), Image.LANCZOS), (x - 5, y - 5))
+    return np.asarray(picture).copy()
 
 
 def numbers(part, left, top, width):
@@ -331,6 +382,7 @@ def painting(name):
         for x, y, turn in ((217, 613, -22), (245, 611, 22)):
             one = number("4", 17, -turn)
             picture.paste(one, (x - 25, y - 25), one)
+        picture = Image.fromarray(dice(name, np.asarray(picture.convert("RGBA")))).convert("RGB")
     if name == "home":
         # The table is drawn now, with the friends round it, so the kitchen comes from a painting without one.
         bare = Image.open(FROM / "home-bare.png").convert("RGB").resize((1536, 1024))

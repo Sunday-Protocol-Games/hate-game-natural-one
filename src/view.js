@@ -233,7 +233,8 @@ export class View {
   }
 
   #put(one, place) {
-    if (one.die) this.#die(one);
+    if (one.lies) this.#lying(one);
+    else if (one.die) this.#die(one);
     else if (one.rope) this.#rope(one);
     else this.#actor(one, place);
   }
@@ -419,6 +420,12 @@ export class View {
       ctx.arc(x, y, mote.r, 0, 7);
       ctx.fill();
     }
+  }
+
+  /** The die on a table, after it has rolled. We look down on it, so the side that counts is on top, and leans back. */
+  #lying({ x, y, r, lies }) {
+    this.#shadow(x, y + r * 0.8, r * 1.1, 0.5);
+    drawDie(this.ctx, x, y, r, both(turned([1, 0, 0], 0.76), showing(lies)));
   }
 
   /** The die that decides, large, in front of everything. `k` goes from 0 to 1 while it tumbles. */
