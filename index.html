@@ -1,0 +1,184 @@
+<!doctype html>
+<!-- Copyright 2027 Sunday Protocol Games -->
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Natural One: A Humans &amp; Tax Evasion Adventure</title>
+    <meta
+      name="description"
+      content="A cartoon that you steer: a demon lord, a castle, and a very good pen."
+    />
+    <link rel="icon" href="content/art/icon.png" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- tools/build.js adds a preload for every module here. -->
+    <script type="module" src="src/page.js"></script>
+  </head>
+  <body>
+    <main id="set">
+      <div id="stage">
+        <div id="tube">
+          <canvas
+            id="film"
+            role="img"
+            aria-label="The film. What happens in it is written below it."
+          ></canvas>
+          <div id="copy" aria-hidden="true"></div>
+
+          <section id="menu" aria-label="The menu">
+            <h1 class="unseen">Natural One: A Humans &amp; Tax Evasion Adventure</h1>
+            <p id="loading" role="status">Sharpening the pencils…</p>
+            <div id="choices" hidden>
+              <button type="button" id="play" class="main">Play</button>
+              <button type="button" id="go-on" hidden>Go on</button>
+              <button type="button" id="options">Options</button>
+              <button type="button" id="about">About</button>
+            </div>
+          </section>
+
+          <p id="wait" role="status" hidden>Sharpening the pencils…</p>
+
+          <section id="card" aria-live="polite" hidden>
+            <div class="paper"><div id="card-words"></div></div>
+            <button type="button" id="turn">Go on</button>
+          </section>
+
+          <section id="over" hidden>
+            <h2 id="over-title" tabindex="-1">The end</h2>
+            <p id="tally"></p>
+            <p>
+              “Same time next week?” By David Singer. A Malebolge Interactive Entertainment release
+              of a Good With Computers production, paid for, in theory, by Infernal Obligations
+              Unlimited.
+            </p>
+            <button type="button" id="again" class="main">Back to the title</button>
+          </section>
+          <button type="button" id="stop" aria-label="Pause" hidden>II</button>
+        </div>
+        <p id="caption" aria-hidden="true"></p>
+      </div>
+      <p id="tell" class="unseen" aria-live="polite"></p>
+      <p id="ask" class="unseen" aria-live="assertive"></p>
+      <div id="pad" role="group" aria-label="What Lord Somebody does">
+        <button type="button" data-move="left">◀<span> Left</span></button>
+        <button type="button" data-move="up">▲<span> Jump</span></button>
+        <button type="button" data-move="act">✦<span> Grab</span></button>
+        <button type="button" data-move="down">▼<span> Duck</span></button>
+        <button type="button" data-move="right">▶<span> Right</span></button>
+      </div>
+    </main>
+
+    <dialog id="options-box" aria-labelledby="options-title">
+      <form method="dialog">
+        <h2 id="options-title">Options</h2>
+        <fieldset>
+          <legend>Time to answer</legend>
+          <label
+            ><input type="radio" name="pace" value="plenty" /> Plenty, and a bit more after each
+            mistake</label
+          >
+          <label
+            ><input type="radio" name="pace" value="forever" /> All the time in the world: the film
+            waits for you</label
+          >
+          <label
+            ><input type="radio" name="pace" value="brisk" /> As it was in the arcade: quick, and a
+            wrong move counts</label
+          >
+        </fieldset>
+        <label
+          ><input type="checkbox" name="captions" /> Words on the picture: what the narrators say,
+          for whoever can’t hear them</label
+        >
+        <label
+          >Which copy of the film
+          <select name="copy" id="copies"></select
+        ></label>
+        <label><input type="checkbox" name="alone" /> Let it play by itself, and just watch</label>
+        <label
+          ><input type="checkbox" name="still" /> Less motion: no shaking, and nothing moves that
+          needn’t</label
+        >
+        <div id="volumes">
+          <label class="slide"
+            >Narrator <input type="range" name="narrator" min="0" max="1" step="0.1"
+          /></label>
+          <label class="slide"
+            >Noises <input type="range" name="sound" min="0" max="1" step="0.1"
+          /></label>
+          <label class="slide"
+            >Music <input type="range" name="music" min="0" max="1" step="0.1"
+          /></label>
+        </div>
+        <p id="later">All of this is under Options too, and you can change it in the middle.</p>
+        <button class="main" id="done">Done</button>
+        <button id="back" value="">Not yet</button>
+      </form>
+    </dialog>
+
+    <dialog id="pause-box" aria-labelledby="pause-title">
+      <form method="dialog">
+        <h2 id="pause-title">The pizza is here</h2>
+        <p>Everybody has put their dice down.</p>
+        <button class="main" value="on">Go on</button>
+        <button value="options">Options</button>
+        <button value="title">Back to the title</button>
+      </form>
+    </dialog>
+
+    <dialog id="chapters-box" aria-labelledby="chapters-title">
+      <form method="dialog">
+        <h2 id="chapters-title">The game master’s notes</h2>
+        <div id="chapters"></div>
+        <button class="main" value="">Close them again</button>
+      </form>
+    </dialog>
+
+    <dialog id="about-box" aria-labelledby="about-title">
+      <form method="dialog">
+        <h2 id="about-title">Natural One</h2>
+        <p>
+          A Humans &amp; Tax Evasion Adventure. It’s a cartoon, and you steer it: when a sign
+          appears, do what it says. The arrow keys (or W, A, S and D) move, and the space bar grabs.
+          With a mouse, click on the sign. On a phone, tap it, or use the buttons, or swipe.
+        </p>
+        <p>Its title is a working title.</p>
+        <p>
+          For mature audiences, 18 and up.*
+          <small
+            >*There is nothing in here that would harm a 13-year-old. They just have not suffered
+            enough to enjoy it.</small
+          >
+        </p>
+        <p><small>Copyright 2027 Sunday Protocol Games. AI tools were used in making it.</small></p>
+        <button class="main">Close</button>
+      </form>
+    </dialog>
+    <!-- What an old tape does to letters: noise that is as wide as the picture and one line high pushes each line
+               a little to the side, and coarser noise eats holes in them. -->
+    <svg width="0" height="0" aria-hidden="true" style="position: absolute; top: 0">
+      <filter id="worn" x="-10%" y="-20%" width="130%" height="140%">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.001 0.22"
+          numOctaves="2"
+          seed="8"
+          result="lines"
+        />
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="lines"
+          scale="13"
+          xChannelSelector="R"
+          yChannelSelector="A"
+          result="torn"
+        />
+        <feTurbulence type="fractalNoise" baseFrequency="0.03 0.3" numOctaves="2" seed="3" />
+        <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  5 0 0 0 -1.35" result="holes" />
+        <feComposite in="torn" in2="holes" operator="in" />
+        <feGaussianBlur stdDeviation="1.1 0.5" />
+      </filter>
+    </svg>
+  </body>
+</html>

@@ -1,0 +1,546 @@
+/* Copyright 2027 Sunday Protocol Games */
+/* SPDX-License-Identifier: Apache-2.0 */
+
+@font-face {
+  font-family: 'Bowlby One';
+  src: url('content/fonts/BowlbyOne-Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Mansalva';
+  src: url('content/fonts/Mansalva-Regular.woff2') format('woff2');
+}
+
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+body {
+  background: #120c16 radial-gradient(ellipse at 50% 35%, #3a2438, #120c16 75%);
+  color: #f6ead2;
+  font:
+    1.05rem/1.4 'Mansalva',
+    cursive;
+  overflow: hidden;
+}
+.unseen {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+#set {
+  height: 100dvh;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto auto;
+  justify-items: center;
+  align-content: center;
+  gap: 0.5rem;
+  padding: max(0.7rem, env(safe-area-inset-top)) 0.7rem max(0.7rem, env(safe-area-inset-bottom));
+}
+/* The set: as large as fits, in the shape of the film. */
+#stage {
+  position: relative;
+  align-self: center;
+  width: min(100%, calc((100dvh - 6.2rem) * 1.5));
+  container-type: inline-size;
+}
+#tube {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  border: clamp(6px, 1.4vw, 20px) solid #2a1c22;
+  border-radius: 5% / 7%;
+  box-shadow:
+    0 0 0 3px #5d4238,
+    0 1.2rem 3rem rgb(0 0 0 / 0.7),
+    0 0 5rem rgb(150 90 200 / 0.18);
+  background: #050308;
+  overflow: hidden;
+  container-type: size;
+}
+#film {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+button {
+  font:
+    1rem/1.2 'Bowlby One',
+    sans-serif;
+  color: #fff3d0;
+  background: #4a1230;
+  border: 3px solid #d9952a;
+  border-radius: 0.7rem;
+  padding: 0.6rem 1.1rem;
+  min-height: 44px;
+  min-width: 44px;
+  cursor: pointer;
+}
+button:hover {
+  background: #6d1b3e;
+}
+button.main {
+  background: #f2ae2e;
+  color: #2a0b16;
+  border-color: #6d0f12;
+}
+button.main:hover {
+  background: #ffd05c;
+}
+:focus-visible {
+  outline: 4px solid #fff;
+  outline-offset: 3px;
+}
+
+#menu {
+  position: absolute;
+  left: 5%;
+  bottom: 6%;
+}
+#choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+#loading {
+  font-size: 1.3rem;
+  background: rgb(20 8 30 / 0.8);
+  padding: 0.3rem 0.8rem;
+  border-radius: 0.5rem;
+}
+#wait {
+  position: absolute;
+  left: 50%;
+  bottom: 8%;
+  transform: translateX(-50%);
+  margin: 0;
+  font-size: 1.3rem;
+  background: rgb(20 8 30 / 0.8);
+  padding: 0.3rem 0.8rem;
+  border-radius: 0.5rem;
+}
+#stop {
+  position: absolute;
+  top: 3.5%;
+  right: 3.5%;
+  background: rgb(30 12 34 / 0.75);
+  padding: 0.3rem 0.7rem;
+}
+
+#card {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 1rem;
+}
+#card.fails {
+  place-content: end center;
+  padding-bottom: 3%;
+  gap: 0.5rem;
+}
+.paper {
+  width: min(82cqw, 44rem);
+  color: #1c2340;
+  padding: 5cqh 5cqw 5cqh 6cqw;
+  font-size: clamp(1rem, 3.5cqw, 1.9rem);
+  line-height: 1.45;
+  transform: rotate(-1.6deg);
+  box-shadow: 0 0.6rem 2rem rgb(0 0 0 / 0.6);
+  /* Printed lines, one for every line of writing: they begin where the writing begins. */
+  background: repeating-linear-gradient(
+      transparent 0 calc(1.45em - 1px),
+      #a9c4dd calc(1.45em - 1px) 1.45em
+    )
+    #fbf6e4;
+  background-origin: content-box;
+}
+.paper p {
+  margin: 0;
+}
+.paper p:first-child {
+  box-shadow: 0 2px #c0392b;
+}
+/* Somebody keeps borrowing what the game master writes with. */
+[data-with='pencil'] .paper {
+  color: #4a4a50;
+}
+[data-with='crayon'] .paper {
+  color: #7a2f9c;
+  font-weight: bold;
+}
+[data-with='ketchup'] .paper {
+  color: #a81508;
+  font-weight: bold;
+  text-shadow: 0 1px 1px rgb(168 21 8 / 0.35);
+}
+[data-with='good'] .paper {
+  color: #16338f;
+}
+.fails .paper {
+  font-size: clamp(0.9rem, 2.7cqw, 1.45rem);
+  padding-block: 2.5cqh;
+}
+
+#over {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  text-align: center;
+  padding: 8%;
+  background: #050308;
+}
+#over h2 {
+  font: clamp(2rem, 8cqw, 4.5rem)/1 'Bowlby One';
+  color: #f2ae2e;
+  margin: 0;
+}
+#over p {
+  max-width: 34rem;
+}
+
+/* The words on the picture: at the foot of it, or at the top when the sign is at the foot. */
+#caption {
+  position: absolute;
+  left: 50%;
+  bottom: 5.5%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 78%;
+  margin: 0;
+  padding: 0.15em 0.7em;
+  border-radius: 0.5rem;
+  background: rgb(12 5 18 / 0.78);
+  text-align: center;
+  text-wrap: balance;
+  font-size: max(0.95rem, 2.7cqw);
+  line-height: 1.3;
+  pointer-events: none;
+}
+#caption.above {
+  top: 5.5%;
+  bottom: auto;
+}
+/* The other narrator has a color of his own, and leans forward. */
+#caption.second {
+  color: #ffd36b;
+  font-style: italic;
+}
+/* On the title screen, about a code. */
+#caption.code {
+  bottom: 24%;
+}
+#caption:empty {
+  display: none;
+}
+/* Without the words, the title screen still has to say what a code does. */
+.wordless #caption:not(.code) {
+  display: none;
+}
+
+/* The copies of the film. They're a coat over the picture, and the film knows nothing about them. */
+#copy {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.real #copy,
+[data-copy='clean'] #copy {
+  display: none;
+}
+[data-copy='tape'] #film {
+  filter: saturate(1.5) contrast(0.92) brightness(1.08) blur(0.7px);
+}
+[data-copy='tape'] #copy {
+  background: repeating-linear-gradient(rgb(0 0 0 / 0.2) 0 2px, transparent 2px 4px);
+  color: rgb(226 230 214 / 0.86);
+  font: bold 4.4cqw/1.1 monospace;
+  letter-spacing: 0.06em;
+  /* The colors have run, and there is a ghost of it to the right. */
+  text-shadow:
+    0.32cqw 0.1cqw 0.15cqw rgb(255 40 90 / 0.6),
+    -0.36cqw 0 0.15cqw rgb(40 200 255 / 0.55),
+    1.3cqw 0 0.35cqw rgb(226 230 214 / 0.22),
+    0 0 1cqw rgb(255 255 255 / 0.25);
+}
+[data-copy='tape'] #copy span {
+  position: absolute;
+  left: 5%;
+  top: 6%;
+  padding: 0.2em 0.5em;
+  margin: -0.2em -0.5em;
+  filter: url('#worn');
+  animation: slip 7s steps(1) infinite;
+}
+/* On a phone the letters are so small that there would be nothing left of them. */
+@container (max-width: 640px) {
+  [data-copy='tape'] #copy span {
+    font-size: 5.6cqw;
+    filter: blur(0.4px);
+  }
+}
+/* Now and then it loses its place, and finds it again. */
+@keyframes slip {
+  0%,
+  62%,
+  70% {
+    transform: none;
+  }
+  60% {
+    transform: translate(0.5cqw, 0.15cqw) skewX(-7deg);
+  }
+  68% {
+    transform: translate(-0.3cqw, 0) skewX(4deg);
+  }
+}
+[data-copy='tape'] #copy span + span {
+  top: auto;
+  bottom: 6%;
+}
+/* The band that wanders over an old tape. */
+[data-copy='tape'] #copy::after {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 7%;
+  background: repeating-linear-gradient(
+    rgb(255 255 255 / 0.35) 0 1px,
+    rgb(160 160 190 / 0.12) 1px 5px
+  );
+  transform: translateY(60cqh);
+  animation: wander 9s linear infinite;
+}
+@keyframes wander {
+  from {
+    transform: translateY(-10cqh);
+  }
+  to {
+    transform: translateY(105cqh);
+  }
+}
+.still #copy span,
+.still #copy::after {
+  animation: none !important;
+}
+[data-copy='wide']:not(.real) #film {
+  transform: scaleY(0.62);
+}
+[data-copy='pocket'] #film {
+  filter: grayscale(1) contrast(1.35) sepia(1) hue-rotate(38deg) saturate(2.6) brightness(0.95);
+}
+[data-copy='pocket'] #copy {
+  background:
+    repeating-linear-gradient(rgb(25 45 10 / 0.35) 0 1px, transparent 1px 5px),
+    repeating-linear-gradient(90deg, rgb(25 45 10 / 0.35) 0 1px, transparent 1px 5px);
+}
+[data-copy='review'] #film {
+  filter: saturate(0.6);
+}
+[data-copy='review'] #copy {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 13cqh;
+  font: 6.2cqw/1 'Bowlby One';
+  color: rgb(255 255 255 / 0.27);
+}
+[data-copy='review'] #copy span {
+  transform: rotate(-17deg);
+  white-space: nowrap;
+}
+[data-copy='heaven'] #film {
+  filter: brightness(1.18) saturate(0.8) contrast(0.9) blur(0.6px);
+}
+[data-copy='heaven'] #copy {
+  background:
+    radial-gradient(ellipse, transparent 45%, rgb(255 236 200 / 0.75) 100%),
+    linear-gradient(160deg, rgb(255 190 214 / 0.28), rgb(255 226 150 / 0.24));
+  color: #6b3d12;
+  font-size: 2.3cqw;
+  text-align: center;
+}
+[data-copy='heaven'] #copy span {
+  position: absolute;
+  inset: 2.5% 0 auto;
+}
+[data-copy='heaven'] #copy span + span {
+  inset: auto 0 2.5%;
+}
+.real[data-copy] #film {
+  filter: none;
+}
+#tube #film.old {
+  filter: grayscale(1) contrast(1.12);
+}
+#chapters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+#chapters button {
+  text-align: left;
+}
+#pad {
+  display: flex;
+  gap: 0.5rem;
+}
+#pad.asks button.now {
+  background: #f2ae2e;
+  color: #2a0b16;
+}
+
+dialog {
+  color: #f6ead2;
+  background: #2a1426;
+  border: 4px solid #d9952a;
+  border-radius: 1rem;
+  max-width: 36rem;
+  width: calc(100% - 2rem);
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+}
+dialog::backdrop {
+  background: rgb(5 3 8 / 0.7);
+}
+dialog h2 {
+  font: 1.7rem 'Bowlby One';
+  color: #f2ae2e;
+  margin: 0 0 0.6rem;
+}
+dialog label {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  min-height: 2.6rem;
+}
+dialog label:has(select) {
+  flex-wrap: wrap;
+}
+dialog select {
+  flex: 1 1 16rem;
+  min-width: 0;
+  min-height: 44px;
+  font: inherit;
+  color: inherit;
+  background: #4a1230;
+  border: 2px solid #d9952a;
+  border-radius: 0.5rem;
+  padding: 0 0.5rem;
+}
+dialog input {
+  accent-color: #f2ae2e;
+  min-width: 1.2rem;
+  min-height: 1.2rem;
+}
+fieldset {
+  border: 2px solid #7a5a48;
+  border-radius: 0.6rem;
+}
+.slide input {
+  flex: 1;
+}
+
+@media (max-width: 640px) {
+  #pad {
+    width: 100%;
+  }
+  #pad button {
+    flex: 1;
+    padding: 0.9rem 0;
+    font-size: 1.3rem;
+  }
+  #pad span {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+  #choices button {
+    padding: 0.35rem 0.7rem;
+  }
+  .paper {
+    padding-block: 3cqh;
+    font-size: 3.4cqw;
+  }
+}
+/* A phone on its side: the picture takes the height, and the buttons stand on either side of it. */
+@media (max-height: 520px) and (orientation: landscape) {
+  #stage {
+    width: min(60vw, calc((100dvh - 1rem) * 1.5));
+  }
+  #set {
+    padding: 0.3rem;
+    grid-template-rows: 1fr;
+  }
+  #pad button {
+    position: absolute;
+    width: 11vw;
+    padding: 0.6rem 0;
+    font-size: 1.3rem;
+  }
+  #pad span {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+  #pad [data-move='left'] {
+    left: 0.6vw;
+    bottom: 34%;
+    width: 8.6vw;
+  }
+  #pad [data-move='right'] {
+    left: 9.9vw;
+    bottom: 34%;
+    width: 8.6vw;
+  }
+  #pad [data-move='up'] {
+    right: 0.6vw;
+    bottom: 56%;
+  }
+  #pad [data-move='act'] {
+    right: 0.6vw;
+    bottom: 34%;
+  }
+  #pad [data-move='down'] {
+    right: 0.6vw;
+    bottom: 12%;
+  }
+}
+/* A phone held upright: the picture, the words and the buttons stay together. */
+@media (max-aspect-ratio: 3 / 4) {
+  #set {
+    grid-template-rows: auto auto auto;
+    gap: 1.2rem;
+  }
+  #stage {
+    width: 100%;
+  }
+  /* The picture is small here, and there is room below it. */
+  #caption,
+  #caption.above {
+    position: static;
+    transform: none;
+    margin: 0.8rem auto 0;
+    font-size: 1.15rem;
+    max-width: 95%;
+  }
+  #caption:empty {
+    display: block;
+    visibility: hidden;
+  }
+  #caption:empty::before {
+    content: '.';
+  }
+}

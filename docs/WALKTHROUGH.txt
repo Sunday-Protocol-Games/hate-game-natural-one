@@ -1,0 +1,404 @@
+===============================================================================
+
+                          N A T U R A L   O N E
+
+                      A Humans & Tax Evasion Adventure
+
+                    THE COMPLETE WALKTHROUGH, version 1.0
+                             for game version 0.1.4
+
+===============================================================================
+
+CONTENTS
+
+   1. Before you start
+   2. The controls
+   3. The walkthrough, part one: Friday
+   4. The walkthrough, part two: the castle
+   5. The walkthrough, part three: the pen
+   6. The walkthrough, part four: next door
+   7. Every way to lose (all 50 of them)
+   8. Everything that gets borrowed
+   9. The face in the glass
+  10. Cheat codes
+  11. Questions that I get
+  12. Legal
+
+
+===============================================================================
+1. BEFORE YOU START
+===============================================================================
+
+SPOILERS. This gives away everything, including the end, and the end is why
+you're playing. If you're stuck on ONE sign, look up that scene and then close
+the file. I mean it. I'll wait.
+
+- There are 19 scenes and 51 signs. For each sign there is ONE right move.
+- You CANNOT lose for good. A mistake takes you back a few seconds, not to the
+  start. There are no lives and there is no score.
+- The game remembers which scene you got to. "Go on" on the title screen takes
+  you there.
+- Losing is half of the game, and somebody has drawn all of it. If you never
+  lose, you've missed 50 scenes. See section 7, and the second code in 10.
+
+
+===============================================================================
+2. THE CONTROLS
+===============================================================================
+
+   LEFT ........ left arrow, or A
+   RIGHT ....... right arrow, or D
+   UP .......... up arrow, or W
+   DOWN ........ down arrow, or S
+   SPACE ....... space bar, or Enter
+
+Or click on the sign. Or use the five buttons under the picture. Or swipe; a
+tap is SPACE.
+
+PLAY asks how you would like it, and then the film begins. If you have no
+opinion, press Enter. Everything that it asks is in Options too.
+
+HOW LONG YOU HAVE. It's in Options, under "Time to answer":
+
+   Plenty .................... 3.2 seconds for each sign
+   All the time in the world . the film waits for you
+   As it was in the arcade ... 1.3 seconds, and a wrong move loses
+
+Every time that you lose on the same sign, you get 0.6 seconds more, until you
+get it right. On the first two settings a wrong move doesn't cost you anything,
+so if you have no idea, try everything.
+
+WORDS ON THE PICTURE are off, because the picture is better without them. If
+you can't hear the narrators, or have turned them down, turn the words on.
+
+WHICH COPY OF THE FILM. There are six. They change how it looks and nothing
+else: every sign, key and time in this file is the same in all of them.
+
+SPACE also turns a card over, and skips a bit of film in which nothing is
+asked. It won't skip the end. Good.
+
+
+===============================================================================
+3. PART ONE: FRIDAY
+===============================================================================
+
+SCENE 1: FRIDAY, BY CAR
+
+   > JUMP!            UP
+   > BACK IN!         LEFT
+
+  Yes, the car can jump. The parking space is BEHIND you: everybody presses
+  right here, and everybody is wrong.
+
+SCENE 2: ONE TRIP
+
+   > RIGHT!           RIGHT
+   > LEAN LEFT!       LEFT
+   > RING IT!         SPACE
+
+  The stack leans to the right, so you lean to the left.
+
+SCENE 3: THE GOOD CHAIR
+
+   > JUMP!            UP
+   > DUCK!            DOWN
+   > SIT!             RIGHT
+
+  The cat isn't faster than you. She only thinks so.
+
+
+===============================================================================
+4. PART TWO: THE CASTLE
+===============================================================================
+
+SCENE 4: THE ORDINARY DOOR
+
+   > LEFT!            LEFT
+   > RIGHT!           RIGHT
+
+  It isn't an ordinary door. Get away from it first, and only then run in.
+
+SCENE 5: THE HALL, AND WHAT ROLLS IN IT
+
+   > JUMP!            UP
+   > LEFT!            LEFT
+
+  The small die is worse than the big one.
+
+SCENE 6: THE PIZZA
+
+   > JUMP!            UP
+   > RIGHT!           RIGHT
+
+SCENE 7: THE CHIPS
+
+   > RUN!             RIGHT
+   > LEAP!            UP
+   > GRAB IT!         SPACE
+
+  Don't look at what is chewing.
+
+SCENE 8: THE WELL
+
+   > HOP ON!          UP
+   > DUCK!            DOWN
+   > LEAN LEFT!       LEFT
+   > BURP!            SPACE
+
+  Turn up the sound for the last one. You've earned it.
+
+SCENE 9: MORE ICE
+
+   > PULL!            SPACE
+   > CATCH IT!        LEFT
+
+  You're the human again. After the ice, don't skip: look at who is in the
+  window over the sink, and at what the others are reading.
+
+SCENE 10: THE SECOND MOON
+
+   > BE A TOY!        SPACE
+   > DUCK!            DOWN
+   > CLOAK UP!        UP
+
+SCENE 11: THE BURNING FLOOR
+
+   > RIGHT FOOT!      RIGHT
+   > LEFT FOOT!       LEFT
+   > LEAP!            UP
+
+  There's no trick to this one. It just hurts.
+
+SCENE 12: RAMP OR STAIRS
+
+   > TURN IT!         SPACE
+   > BLESS HIM!       SPACE
+   > LEFT!            LEFT
+
+  There's a long talk before the first sign, and it isn't at the table. Let
+  them finish. Then you're under a chandelier, so go LEFT as soon as time
+  starts again.
+
+SCENE 13: THE WRONG HALL
+
+   > RUN!             RIGHT
+   > JUMP!            UP
+   > GRAB IT!         SPACE
+   > OUT!             RIGHT
+
+  When there's nothing left at all, wait. Somebody helps.
+
+SCENE 14: THE HERO
+
+   > CLIMB!           UP
+   > HOLD ON!         SPACE
+   > SWING!           LEFT
+
+  He really does have to be home by ten.
+
+
+===============================================================================
+5. PART THREE: THE PEN
+===============================================================================
+
+SCENE 15: THE ANCIENT BEAST
+
+   > RIGHT!           RIGHT
+   > DUCK!            DOWN
+   > GRAB IT!         SPACE
+
+  You get the pen here. It's too easy. You're right to worry.
+
+SCENE 16: THE ONE WHO BORROWS
+
+   > DUCK!            DOWN
+   > LEFT!            LEFT
+   > JUMP!            UP
+
+  Stapler, stamp, tape. She smiles in the same way all through it.
+
+SCENE 17: THE LAST ROLL
+
+   > THROW IT!        SPACE
+   > GRAB IT!         SPACE
+
+  You need a 20. You'll get a 1. You ALWAYS get a 1, and no code changes it.
+  Look at the name of the game.
+
+  The second sign comes very late, after everything has fallen out of her
+  sleeves. Watch the pen, not the pile.
+
+
+===============================================================================
+6. PART FOUR: NEXT DOOR
+===============================================================================
+
+SCENE 18: THE END, NEARLY
+
+  Nothing is asked. The screen goes dark. THE GAME IS NOT OVER. Don't close it.
+
+SCENE 19: FRIDAY, BY CAR
+
+   > BACK IN!         LEFT
+   > LEAN LEFT!       LEFT
+   > RING IT!         SPACE
+   > SIT!             RIGHT
+
+  You've done all four of these before, so you already know how. That's the
+  idea.
+
+  Stay for the credits. The two of them are still talking.
+
+  When it's over, the game tells you how many times you rolled a 1. There are
+  three things that it can say: one for never, one for once, and one for
+  everybody else.
+
+
+===============================================================================
+7. EVERY WAY TO LOSE
+===============================================================================
+
+Miss the sign, and this happens. The number is the scene.
+
+   1  JUMP! ......... a guest gets in
+   1  BACK IN! ...... you find a space with a hedge in it
+   2  RIGHT! ........ soup
+   2  LEAN LEFT! .... two trips
+   2  RING IT! ...... two trips again
+   3  JUMP! ......... the small die
+   3  DUCK! ......... the lamp
+   3  SIT! .......... the stool
+   4  LEFT! ......... eaten
+   4  RIGHT! ........ eaten, too (it's the same one, so it counts once)
+   5  JUMP! ......... the small die, and then the big one
+   5  LEFT! ......... only the big one
+   6  JUMP! ......... cheese, from below
+   6  RIGHT! ........ cheese, from above
+   7  RUN! .......... onion dip
+   7  LEAP! ......... you taste of cloak
+   7  GRAB IT! ...... onion dip again
+   8  HOP ON! ....... the well leaves without you
+   8  DUCK! ......... out to dry
+   8  LEAN LEFT! .... a light fixture
+   8  BURP! ......... good manners
+   9  PULL! ......... the tray stays, and you go
+   9  CATCH IT! ..... all of it on your head
+  10  BE A TOY! ..... a pocket, a marble and a cookie
+  10  DUCK! ......... the dinosaur
+  10  CLOAK UP! ..... the slipper
+  11  RIGHT FOOT! ... the first scream
+  11  LEFT FOOT! .... the second scream
+  11  LEAP! ......... the third scream
+  12  TURN IT! ...... a dozen arrows, and all of them miss
+  12  BLESS HIM! .... the sneeze
+  12  LEFT! ......... a light fixture, again
+  13  RUN! .......... a smudge
+  13  JUMP! ......... off the page
+  13  GRAB IT! ...... you remember about the floor
+  13  OUT! .......... a smudge, with a door
+  14  CLIMB! ........ down the well
+  14  HOLD ON! ...... down the well
+  14  SWING! ........ down the well
+  15  RIGHT! ........ the first paw
+  15  DUCK! ......... the second paw
+  15  GRAB IT! ...... both paws
+  16  DUCK! ......... attached to a document
+  16  LEFT! ......... approved
+  16  JUMP! ......... a gift
+  17  THROW IT! ..... the cat is on the die
+  17  GRAB IT! ...... nearly
+  19  BACK IN! ...... home again, eleven seconds
+  19  LEAN LEFT! .... a plant
+  19  RING IT! ...... it was only a door
+  19  SIT! .......... you say that you're fine
+
+
+===============================================================================
+8. EVERYTHING THAT GETS BORROWED
+===============================================================================
+
+A small white hand in a lace cuff. Once you've seen it, you'll see it
+everywhere:
+
+  Scene  8 .......... the bottle cap
+  Scene 10 .......... the dinosaur
+  Scene 11 .......... a toy brick (she puts it back, and she isn't happy)
+  Scene 12 .......... the arrow
+  Scene 13 .......... the pencil
+  Scene 14 .......... the rope (too late)
+  Scene 16 .......... THE PEN
+  Scene 19 .......... the lawn sprinkler, when everybody has gone in
+
+In scene 17 most of it falls out again. Count the pens.
+
+
+===============================================================================
+9. THE FACE IN THE GLASS
+===============================================================================
+
+It isn't a fault in your screen.
+
+Somebody is reflected in it. He's playing. He winces when you lose, and he
+leans when you lean. In scene 9 you can see him from the other side. In scene
+13 he helps. After scene 18 you know who he is, and then you'll want to play
+the whole thing again and watch only him. I did.
+
+
+===============================================================================
+10. CHEAT CODES
+===============================================================================
+
+Do these on the TITLE SCREEN, with the arrow keys, W A S D, the buttons under
+the picture, or swipes. A line in the picture tells you that it worked. Doing a
+code again turns it off, and so does closing the page.
+
+  RIGHT UP LEFT DOWN RIGHT UP
+
+      The game master's notes. Go straight to any scene.
+
+  DOWN DOWN UP DOWN DOWN UP
+
+      Butterfingers. Everything goes wrong ONCE, even if you do it right. Then
+      do it again, and it works. This is how to see all of section 7 in one
+      evening.
+
+  LEFT RIGHT LEFT RIGHT LEFT RIGHT
+
+      The old television. No color.
+
+  UP UP UP DOWN
+
+      The cat does everybody's voice.
+
+You can have the last three at the same time, and you should.
+
+
+===============================================================================
+11. QUESTIONS THAT I GET
+===============================================================================
+
+Q. Can I roll something else?
+A. No.
+
+Q. How do I beat the cat?
+A. You don't. You get out of her way.
+
+Q. Is it a ramp?
+A. Page forty.
+
+Q. My little sister can't press the keys in time.
+A. Options, "All the time in the world". It's the same film, and she'll see all
+   of it. There's also a box there that lets it play by itself.
+
+Q. What does he write on the card at the end?
+A. Play it.
+
+
+===============================================================================
+12. LEGAL
+===============================================================================
+
+This walkthrough may be posted anywhere, as long as nobody changes it and
+nobody charges for it. If you paid for this, you rolled a 1.
+
+Copyright 2027 Sunday Protocol Games. All rights reserved.

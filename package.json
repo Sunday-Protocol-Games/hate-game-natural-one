@@ -1,0 +1,16 @@
+{
+  "name": "natural-one",
+  "version": "0.1.4",
+  "description": "A cartoon you steer: a demon plays a human who plays a demon.",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE.md",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node tools/serve.js",
+    "test": "node --test",
+    "build": "node tools/build.js"
+  }
+}

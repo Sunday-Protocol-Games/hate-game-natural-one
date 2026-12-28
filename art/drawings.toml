@@ -1,0 +1,884 @@
+# What the image tool was asked for, for the ten-second test.
+
+style = "Lavish hand-drawn animation for a cinema feature of about 1980: confident hand-inked outlines of varying thickness in dark colored ink, flat cel paint with one crisp shadow tone and one highlight tone, elastic, expressive, theatrical poses, big readable shapes. An entirely original design, not resembling any known character, film or game. No writing, no logo, no signature."
+
+[[drawing]]
+id = "lord-a"
+size = "1536x1024"
+ask = "MODEL SHEET of one character on a plain flat light gray background: the same character four times, full body: front view, three-quarter view, side view, and running in panic. He is a demon lord as an excited human teenager would imagine one for a tabletop game: magnificently overdone, and secretly a big softie. Very tall and top-heavy, with a huge chest, thin nimble legs and big boots; plum-purple skin; two enormous curling ram horns with gold tips; a long chin with a small pointed black beard; thick expressive eyebrows, large yellow eyes; black armor with far too many spikes on the shoulders; a ragged crimson cape; a wide gold belt with a skull buckle; big four-fingered black gauntlets; a thin tail with a spade tip. Simple enough shapes to be drawn a thousand times."
+
+[[drawing]]
+id = "lord-b"
+size = "1536x1024"
+ask = "MODEL SHEET of one character on a plain flat light gray background: the same character four times, full body: front view, three-quarter view, side view, and running in panic. He is a demon lord as an excited human teenager would imagine one for a tabletop game: vain, dramatic and easily startled. Lanky and elastic, all elbows and knees, with a long neck and a long rubbery expressive face; brick-red skin; two tall swept-back antelope horns; a magnificent curled black mustache; huge pale eyes with tiny pupils; a towering spiked black collar, a small breastplate, a long sweeping midnight-blue cloak with an orange lining, striped tights and pointed boots; four-fingered hands in gray gloves; a long tail that shows what he feels. Simple enough shapes to be drawn a thousand times."
+
+[[drawing]]
+id = "corridor"
+size = "1536x1024"
+ask = "BACKGROUND PAINTING only, with no characters: rich gouache, painterly, no ink outlines. A long torchlit castle corridor seen straight down its middle from low down, one-point perspective, the far end small and glowing orange, a worn stone floor with a shallow groove down the middle, tall gothic arches, purple and teal shadows, warm torchlight in pools, cobwebs. In the near left wall is a deep dark doorway-like alcove, plainly large enough to jump into. The middle of the floor is empty and clear."
+
+[[drawing]]
+id = "die"
+size = "1024x1024"
+ask = "One colossal twenty-sided gaming die (a regular icosahedron) carved out of cracked black-green stone with worn gold edges and gold numerals cut into its triangular faces, seen from the front and slightly above, menacing, filling the picture, on a perfectly flat pure bright green (#00FF00) background with no shadow on it. The face toward us shows the numeral 1."
+
+[[drawing]]
+id = "watcher"
+size = "1536x1024"
+ask = "On a perfectly flat pure black background, a GRID of 4 columns and 2 rows of the same head and shoulders, the same size, centered in each cell, facing us exactly, lit only by a bluish screen in front of him from slightly below, the rest falling into black: an ordinary middle-aged demon at home in the evening, broad tired friendly face, short blunt horns, reading glasses, an old cardigan. Painted softly and realistically, without ink outlines. The eight expressions: 1 calm, watching; 2 blinking, eyes closed; 3 leaning in, eyes wide; 4 wincing, one eye shut, teeth bared; 5 laughing hard; 6 mortified, looking away to the side; 7 touched, eyes wet; 8 eating a chip."
+
+# The animation itself: sheets of drawings that follow each other, like a flip book.
+
+[[drawing]]
+id = "run"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character in a RUN CYCLE, running straight toward us in terror, mouth open, seen from the front, 8 consecutive drawings of one loop in a strict grid of 4 columns and 2 rows, read left to right, then the second row. The same size and the same height of the hips in each cell, centered, whole figure from horns to boots inside its cell with an empty margin all round, never touching a neighbor. The drawings: 1 his right boot lands far forward toward us, left leg trailing behind; 2 the weight sinks onto the bent right leg, body squashed low; 3 passing, left knee coming forward; 4 pushing off the right toe, body stretched high, both feet off the floor; 5 his left boot lands far forward toward us, right leg trailing; 6 weight sinks onto the bent left leg, squashed low; 7 passing, right knee coming forward; 8 pushing off the left toe, stretched high. The arms pump opposite to the legs. The cloak billows up behind him and ripples from drawing to drawing. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "dive"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character DIVING SIDEWAYS TO THE LEFT OF THE PICTURE for safety, 6 consecutive drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor. The drawings: 1 mid-run toward us, eyes snapping to the left of the picture; 2 anticipation: he crouches and coils toward the right, squashed, arms back; 3 he launches to the left, whole body stretched long like elastic, arms out ahead; 4 flying flat through the air to the left, cloak and tail streaming behind to the right; 5 hands first, folding up, cloak falling over his head; 6 a heap on the floor, upside down, boots in the air, one eye looking out. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "flat"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: harmless cartoon slapstick, no blood: the same character after a giant stone die has rolled over him, 6 consecutive drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor. The drawings: 1 squashed perfectly flat on the floor like a paper cut-out, seen from the front and above, arms and legs out like a star, astonished face; 2 his flat head peels up from the floor and looks at us; 3 he stands up, still flat and thin as paper, wobbling like a sheet; 4 he looks down at himself, dismayed, mustache drooping; 5 he raises one flat finger to make a point; 6 he folds slowly in the middle like a wet playing card. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "peek"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character, from the waist up, LEANING OUT FROM THE LEFT, 6 consecutive drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, inside its cell with an empty margin, never touching a neighbor. The drawings: 1 only the tips of the horns and two eyes looking out; 2 the whole long neck out, looking to the right, frightened; 3 looking at us, still frightened; 4 closed eyes, an enormous sigh, his whole face sagging; 5 collecting himself, twirling his mustache; 6 a splendid smug pose, chin high, as if he had planned it all. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+# ---- The gate ----
+
+[[drawing]]
+id = "gate"
+size = "1536x1024"
+ask = "BACKGROUND PAINTING only, with no characters: rich gouache, painterly, no ink outlines. The front of an absurdly sinister castle at night, seen from the end of a narrow stone causeway that leads straight to it, camera low. In the middle a big plain dark round-topped stone archway, whose inside is empty and black, with a wide stone threshold in front of it. Crooked towers, a huge pale moon, violet storm clouds, teal shadows, two torches. The causeway in front is empty and clear."
+
+[[drawing]]
+id = "door"
+size = "1536x1024"
+ask = "ANIMATION SHEET of a castle DOOR THAT IS ALIVE, 6 consecutive drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row, the same scale and position in each cell, with an empty margin, never touching a neighbor. It is a tall round-topped door of dark oak planks with iron bands, seen straight from the front: 1 an ordinary closed door, with two iron studs and a ring for a knocker; 2 the studs have opened as two sly yellow eyes, the ring is its nose, and a thin crooked line of a mouth shows across the lower half; 3 grinning broadly, with teeth made of splintered planks; 4 mouth gaping enormously open over the whole lower half, a red carpet for a tongue lolling out; 5 mouth snapped shut, cheeks bulging, eyes crossed; 6 content, eyes half closed, a scrap of dark blue cloak with orange lining hanging from the corner of its mouth. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "arrive"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character seen from BEHIND in three-quarter back view, walking grandly away from us toward something, 8 consecutive drawings of one loop of a proud strutting WALK CYCLE in a strict grid of 4 columns and 2 rows, read left to right, then the second row. The same size and hip height in each cell, whole figure inside its cell with an empty margin, never touching a neighbor. High steps like a parade horse, chest out, the cloak swinging from side to side, the tail curling with each step: 1 right foot lands ahead; 2 weight on the right; 3 left knee high; 4 rising on the toe; 5 left foot lands ahead; 6 weight on the left; 7 right knee high; 8 rising on the toe. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "recoil"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character seen from the side, facing RIGHT, 6 consecutive drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor: 1 a splendid pose, one arm flung out, about to knock on a door; 2 he freezes, eyes wide; 3 anticipation: he squashes down like a spring; 4 he leaps backward to the LEFT, stretched, arms and legs flung forward to the right, cloak over his head; 5 he lands sitting on his behind, legs in the air; 6 he sits on the ground, hair on end, panting, looking at us. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+# ---- The pizza ----
+
+[[drawing]]
+id = "hall"
+size = "1536x1024"
+ask = "BACKGROUND PAINTING only, with no characters: rich gouache, painterly, no ink outlines. A vast gothic banqueting hall seen from the side like a stage, very high ceiling lost in shadow, a long stone floor along the bottom, tall windows with moonlight, banners with no writing or symbols, at the far right a stone balcony with steps, about halfway up. Purple and teal shadows, warm candlelight. The middle of the air and the floor are empty and clear. No chandelier."
+
+[[drawing]]
+id = "chandelier"
+size = "1024x1024"
+ask = "One large round iron castle chandelier with a dozen burning candles hanging from a thick chain that runs straight up out of the top of the picture, seen exactly from the side, on a perfectly flat pure bright green (#00FF00) background with no shadow on it."
+
+[[drawing]]
+id = "cheese"
+size = "1536x1024"
+ask = "ANIMATION SHEET of a giant WAVE OF MELTED PIZZA CHEESE and tomato sauce rolling from left to right, seen from the side, 6 consecutive drawings of a loop in a strict grid of 3 columns and 2 rows, read left to right, then the second row, the same size in each cell, with an empty margin, never touching a neighbor. A towering curling breaker of glossy golden mozzarella with long stretching strings, streaked with red sauce, carrying slices of pepperoni as big as cartwheels, olives and a mushroom; its crest curls to the right and drips, a little further round in each drawing. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "swing"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character seen from the side, facing RIGHT, 6 consecutive drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor: 1 crouching to jump, looking up; 2 leaping straight up, stretched very long, both arms reaching up; 3 hanging by both hands from something above that is not drawn, legs pedaling; 4 hanging and swinging, body and legs flung to the LEFT, cloak trailing; 5 hanging and swinging, body and legs flung to the RIGHT, cloak trailing; 6 letting go, flying to the right through the air, arms wheeling, delighted and terrified. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "cheesed"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: harmless cartoon slapstick: the same character COVERED IN MELTED PIZZA CHEESE, facing us, 6 consecutive drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor: 1 a lumpy man-high mound of golden cheese with only two horns sticking out of the top; 2 two eyes blink open in the mound; 3 his face pushes out, strings of cheese stretching from his mustache; 4 a slice of pepperoni slides down over one eye; 5 he tastes it, thoughtfully; 6 he shrugs: it is quite good. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+# ---- The cat ----
+
+[[drawing]]
+id = "vault"
+size = "1536x1024"
+ask = "BACKGROUND PAINTING only, with no characters: rich gouache, painterly, no ink outlines. A round treasure chamber deep in a castle, seen from the front: heaps of gold and jewels at both sides, and in the middle at the right third a tall stone pedestal with a red velvet cushion on it, empty, in a shaft of golden light from above. The whole ceiling is missing, open to a warm, enormous, blurry darkness. Teal and purple shadows. The floor in front is empty and clear. Nothing on the cushion."
+
+[[drawing]]
+id = "sneak"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character seen from the side, facing RIGHT, 8 consecutive drawings of one loop of an exaggerated tiptoe SNEAKING WALK CYCLE in a strict grid of 4 columns and 2 rows, read left to right, then the second row. The same size and hip height in each cell, whole figure inside its cell with an empty margin, never touching a neighbor. Hands held up like a mouse's paws, back arched, enormous careful steps, tail held high, eyes darting. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "cat"
+size = "1536x1024"
+ask = "ANIMATION SHEET of a gigantic, ordinary, very fluffy orange tabby HOUSE CAT, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row, the same scale in each cell, with an empty margin, never touching a neighbor. First row, only its huge head and chest seen from the front, looking down at something small: 1 sleepy; 2 suddenly fascinated, pupils enormous and round, ears forward; 3 delighted, wiggling. Second row, only one enormous front leg and paw seen from the side, reaching down from the top of the cell: 4 raised, paw curled; 5 striking down to the left, toes spread; 6 flat on the ground, pressing. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "dodge"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character seen from the side, facing RIGHT, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor: 1 looking straight up with dawning horror; 2 hopping aside to the RIGHT, one leg up, arms out; 3 landed on one foot, wobbling; 4 throwing himself flat on his belly on the floor, hands over his horns; 5 batted through the air, spinning, all arms and legs, dizzy; 6 lying on his back, limp, ruffled and licked, hair and mustache combed the wrong way, one finger raised. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "triumph"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character, three-quarter view from the front, 6 consecutive drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor. He has won back his favorite thing in the world, an ordinary click ballpoint pen, blue and gold: 1 reaching out toward the pen with a trembling hand; 2 holding the pen up to the light with both hands, eyes shining; 3 pressing the pen to his cheek, eyes closed, in bliss; 4 clicking it with his thumb, with rapt attention; 5 one arm flung up holding the pen aloft, cloak billowing, a hero; 6 sliding the pen carefully into his belt and patting it. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "pen"
+size = "1024x1024"
+ask = "One ordinary click ballpoint pen, blue barrel, gold clip, gold button and gold tip, lying diagonally, drawn very large and with great love, on a perfectly flat pure bright green (#00FF00) background with no shadow on it."
+
+# ---- The table, and the face in the glass ----
+
+[[drawing]]
+id = "table"
+size = "1536x1024"
+ask = "PAINTING with no people and no hands in it: rich gouache, painterly. A kitchen table at night seen from directly above, under a warm hanging lamp: a game evening among friends. In the middle a large sheet of graph paper with a castle floor plan drawn on it in pencil (rooms and corridors, no writing). Around it: a bowl of chips, two plain teal soda cans with no label, stripe, wave or marking of any kind, an open pizza box with a slice missing, pencils, an eraser, one twenty-sided die of black-green stone with gold edges, one small blue four-sided die (a pyramid), a blue and gold click ballpoint pen, a small painted miniature figure of a red demon in a dark blue cloak standing on the map, and at the edge of the picture the back and one ear of a sleeping orange cat. Cozy, golden, deep shadows at the corners. No readable writing anywhere."
+
+[[drawing]]
+id = "watcher-look"
+size = "1536x1024"
+refs = ["watcher"]
+ask = "Not in the inked style: painted softly and realistically without ink outlines, exactly like the attached picture, the same demon, light and framing. On a perfectly flat pure black background, a GRID of 4 columns and 2 rows of the same head and shoulders, the same size, centered in each cell, facing us: 1 only his eyes and brows look to the LEFT of the picture, urgently; 2 only his eyes look to the RIGHT of the picture, urgently; 3 only his eyes look UP; 4 only his eyes look DOWN; 5 one hand over his eyes in embarrassment, peeping between the fingers; 6 both fists raised, cheering quietly; 7 sipping from a mug; 8 eyebrows raised, impressed, lips pursed."
+
+[[drawing]]
+id = "watcher-end"
+size = "1536x1024"
+refs = ["watcher", "pen"]
+ask = "Not in the inked style: painted softly and realistically without ink outlines, exactly like the attached picture of the demon, the same demon, light and framing, but a little brighter. On a perfectly flat pure black background, a GRID of 3 columns and 2 rows of the same head and shoulders, the same size, centered in each cell, facing us: 1 deeply moved, eyes wet, smiling; 2 wiping one eye with a knuckle; 3 looking down at the breast pocket of his cardigan; 4 holding up his own blue and gold ballpoint pen, exactly the attached pen, between finger and thumb, looking at it fondly; 5 clicking it, with a small private smile; 6 noticing US, startled, eyes wide."
+
+[[drawing]]
+id = "watcher-pen"
+size = "1536x1024"
+refs = ["watcher-end", "pen"]
+ask = "Not in the inked style: painted softly and realistically without ink outlines, exactly like the attached picture of the demon: the same demon, the same head and shoulders, light, framing and size, in a GRID of 3 columns and 2 rows on a perfectly flat pure black background, centered in each cell, facing us. In each he holds his blue and gold click ballpoint pen (the attached pen, once, correct and whole) in his right hand, which is raised beside his chin at the left of the cell. THE GRIP MUST BE RIGHT, the way anybody clicks a pen: the pen stands upright, push button up, writing tip down; the closed hand is wrapped AROUND the barrel, with the four fingers curled in front of it one above the other, so that they cover the middle of the pen, and only the top with the button and clip sticks out above the hand and only the tip below it; the THUMB is on top, on the button. The hand has one thumb and four fingers, no more and no fewer. 1 looking at the pen fondly, the thumb raised a little above the button; 2 the thumb has pressed the button down, a small private smile; 3 exactly as 1, but smiling at the pen; 4 exactly as 2, with his eyes closed, content; 5 noticing US, startled, eyes wide, mouth a little open, thumb still on the button; 6 the same, with a shy, caught smile."
+
+[[drawing]]
+id = "dash"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character in a RUN CYCLE seen exactly from the side, running to the RIGHT as fast as he can, terrified, mouth open, 8 consecutive drawings of one loop in a strict grid of 4 columns and 2 rows, read left to right, then the second row. The same size and hip height in each cell, whole figure inside its cell with an empty margin, never touching a neighbor. 1 near leg lands far ahead, far leg stretched behind; 2 weight sinks on the bent near leg; 3 passing, far knee comes forward; 4 pushes off, both feet off the floor; 5 far leg lands far ahead, near leg stretched behind; 6 weight sinks on the bent far leg; 7 passing, near knee comes forward; 8 pushes off, both feet off the floor. Arms pump opposite to the legs; the cloak streams out behind to the left and ripples. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "dust"
+size = "1536x1024"
+ask = "ANIMATION SHEET of one cartoon DUST PUFF on the ground, 6 consecutive drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row, centered, with an empty margin: 1 a small burst; 2 bigger, billowing; 3 biggest, round curls; 4 breaking into separate curls; 5 thin wisps; 6 a few last wisps. Warm gray-lilac smoke with inked outlines. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "four"
+size = "1024x1024"
+ask = "One four-sided gaming die (a sharp-pointed tetrahedron) of glossy blue plastic, sitting on its base with one wicked point straight up, seen from the front and slightly above, on a perfectly flat pure bright green (#00FF00) background with no shadow on it. No numerals."
+
+[[drawing]]
+id = "title"
+size = "1536x1024"
+ask = "This picture has lettering in it, and the lettering is all there is: the two words NATURAL ONE, spelled exactly so, on two lines, as the hand-painted main title of an animated cinema adventure: huge, bouncy, theatrical gothic-cartoon letters in molten gold with dark red depth and thick ink outlines, slightly arched; the letter O of ONE is a twenty-sided die of black-green stone with gold edges, showing the numeral 1. A thin red spade-tipped tail curls out of the final E. On a perfectly flat pure bright green (#00FF00) background, no shadow on it, with an empty margin all round."
+
+[[drawing]]
+id = "poster"
+size = "1536x1024"
+refs = ["lord-b", "gate"]
+ask = "A finished PAINTED TITLE BACKDROP in rich gouache with the character in inked cel style: the character of the first attached picture stands in the lower right on a crag, seen from a low angle, in the most magnificent heroic pose he can manage, cloak flying to the right, chin up, pointing at the castle of the second picture far away on the left under a huge pale moon. The top half and the center are open violet sky with clouds, left empty for a title. He has four-fingered gloves and two arms, two legs, one tail."
+
+# The poster in layers, so that its clouds can move.
+
+[[drawing]]
+id = "poster-front"
+size = "1536x1024"
+refs = ["poster"]
+ask = "Exactly the attached picture again, every part of the castle, the path, the hills, the rocks, the grass and the character in the same place, at the same size and in the same colors, with ONE change: the whole sky, with its clouds and the moon, is gone, and in its place is perfectly flat pure bright green (#00FF00), also between the towers, through the arches, and between the character's arm, tail, legs and cloak. The edges against the green are clean and sharp. No glow, no mist and no shadow on the green. Nothing in the picture itself is that green."
+
+[[drawing]]
+id = "poster-sky"
+size = "1536x1024"
+refs = ["poster"]
+ask = "BACKGROUND PAINTING only, in the same rich gouache and the same colors as the attached picture: only its night sky, with nothing in front of it: no castle, no hills, no rocks, no character. The violet sky, darker at the top and lighter toward the bottom, with soft diagonal brush strokes, and the same huge pale moon in exactly the same place at the same size, whole and round, with a faint glow round it. NO clouds at all, not even in front of the moon."
+
+[[drawing]]
+id = "poster-clouds"
+size = "1536x1024"
+refs = ["poster"]
+ask = "Only CLOUDS, painted in the same gouache and the same lilac and pale pink colors as the clouds in the attached picture, on a perfectly flat pure BLACK (#000000) background: a long loose band of six or seven separate windswept clouds of different sizes, their long wisps trailing to the LEFT, spread over the whole width and height with plenty of empty black between them. Their thin parts fade softly into the black. No sky, no moon, no stars, no castle, no character, nothing else."
+
+[[drawing]]
+id = "poster-wisps"
+size = "1536x1024"
+refs = ["poster-clouds", "poster"]
+ask = "Only CLOUDS, in the same gouache as the first attached picture, but others: high, thin, far-away streaks and small torn wisps, darker and more violet, on a perfectly flat pure BLACK (#000000) background, nine or ten of them, long and flat and slightly slanting, spread over the whole width and height with plenty of empty black between them, fading softly into the black. No sky, no moon, no stars, nothing else."
+
+# ---- Before the table: a human, and how a human gets to one ----
+
+[[drawing]]
+id = "human"
+size = "1536x1024"
+ask = "MODEL SHEET of one character on a plain flat light gray background: the same character four times, full body: front view, three-quarter view, side view facing right, and running in a panic to the right. An ordinary, kind, slightly rumpled human adult in their thirties, on the way to a game evening with friends on a cold night: medium-brown skin, a round soft face with a big nose, large round glasses, dark curly hair bursting out from under a mustard-yellow knitted hat, a puffy teal winter jacket, a very long rust-red scarf, brown corduroy trousers, big clumsy boots. On both hands thick mustard-yellow knitted MITTENS, each a plain rounded mitten with one thumb and no separate fingers. Elastic, warm, funny, with a face that shows everything. Two arms, two legs, correct human anatomy. Simple enough shapes to be drawn a thousand times."
+
+[[drawing]]
+id = "street"
+size = "1536x1024"
+ask = "BACKGROUND PAINTING only, with no characters, no cars and no animals: rich gouache, painterly, no ink outlines. A quiet suburban street on an autumn night seen exactly from the side, like a stage: along the bottom quarter a flat empty asphalt road running straight from the left edge to the right edge, above it a curb, a strip of grass and a sidewalk, and behind them cozy crooked houses with warm lit windows, hedges, bare trees, mailboxes, two glowing street lamps, an even blue-violet night sky with small stars and thin clouds, and NO MOON anywhere. Fallen orange leaves. No writing, no numbers. The road is empty and clear."
+
+[[drawing]]
+id = "yard"
+size = "1536x1024"
+ask = "BACKGROUND PAINTING only, with no characters, no animals and no water: rich gouache, painterly, no ink outlines. The front yard of a small cozy crooked house on an autumn night, seen exactly from the side like a stage: a flat garden path runs along the bottom from the left edge to the right, across a lawn with fallen orange leaves; at the right side of the picture stands the front of the house with one low stone step and an entirely ordinary closed wooden front door, painted dark green-blue, seen nearly from the front, a round brass doorbell button beside it, a warm porch lamp above it; a glowing window with drawn curtains. At the left a picket fence. Blue-violet night sky. No writing, no numbers. The path is empty and clear."
+
+[[drawing]]
+id = "home"
+size = "1536x1024"
+ask = "BACKGROUND PAINTING only, with no people, no animals: rich gouache, painterly, no ink outlines. The inside of a small, warm, cluttered house at night seen exactly from the side like a stage set: a flat wooden floor runs along the bottom from the left edge to the right edge. At the left the inside of the front door, a heap of shoes and coats on hooks. In the middle a narrow hallway wall with crooked picture frames showing only landscapes. At the right third a wide open archway into a kitchen, in it a round wooden table with a big hanging lamp of yellow glass, a bowl of chips, dice and paper on the table, and in front of the table, at the left of it, one empty comfortable red upholstered armchair with its seat facing left. On the kitchen wall the soft blurred shadows of three friends laughing. The floor is empty and clear. No writing."
+
+# `company` was drawn from the table up. `company-cut` is its first drawing on a taller sheet, and this is what is under it.
+[[drawing]]
+id = "company-whole"
+size = "1024x1024"
+refs = ["company-cut"]
+ask = "COMPLETE the attached drawing DOWNWARD. It was cut off in a flat straight line at the front of the table; everything that is there now stays exactly where it is, at the same size, with the same people, poses, faces, clothes and things, in the same ink line and flat cel colors. Continue it into the empty space below, down to a floor line about 90 pixels above the bottom of the picture: the round wooden tabletop gets its complete front rim, a smooth CONVEX CURVE bulging down toward us, lowest in the middle and rising at both sides to meet the edges that are already drawn, with a thick rounded edge; no straight horizontal line anywhere along the front of the table. Under it, in the middle, one sturdy turned wooden pedestal with four short curved feet. Behind the pedestal, in the soft shadow under the table, sit the same three people on simple wooden chairs, with correct human anatomy, exactly TWO legs each, six legs in all, knees bent, feet flat on the floor and pointing toward us, each person's legs directly below that person: at the left the one with the silver braid, the purple bathrobe hanging to the shins over gray pajama legs, purple slippers; in the middle the bearded one, wide brown trousers, enormous orange woolen socks with a cream zigzag; at the right the one with the colander, blue jeans and navy canvas sneakers with cream laces. No bare feet, no hands under the table, no tablecloth. An empty margin all round. Perfectly flat pure bright green (#00FF00) background, no shadows on it, and nothing in the drawing is green."
+
+[[drawing]]
+id = "home-bare"
+size = "1536x1024"
+refs = ["home"]
+ask = "EXACTLY the attached painting again, the same size, framing, colors, brushwork and light, every object in the same place, with only this change: the round wooden table, everything on it, its pedestal, and all the wooden chairs around it are GONE. Where they stood is the plain warm kitchen wall with the same three soft shadows of heads and shoulders on it, a simple baseboard, and the empty wooden floor running back to the wall in the lamplight. The red armchair with the blanket, the hanging lamp, the shelf, the pans, the white jar, the flowers, the hallway, the pictures, the coats and the shoes all stay exactly as they are."
+
+[[drawing]]
+id = "raccoon"
+size = "1536x1024"
+ask = "ANIMATION SHEET: a delighted RACCOON balancing on top of a dented gray metal garbage can that lies on its side and ROLLS TO THE LEFT, the raccoon running on it like a lumberjack on a log, seen exactly from the side, 6 consecutive drawings of one loop in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same size and position in each cell, whole figure inside its cell with an empty margin, never touching a neighbor. The can is a cylinder lying across, seen from its round end, its lid handle a little further round in each drawing. No writing. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "tabby"
+size = "1536x1024"
+ask = "ANIMATION SHEET of an ordinary, very fluffy, rather round orange tabby HOUSE CAT seen from the side, facing RIGHT, whole body, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row, the same scale in each cell, with an empty margin, never touching a neighbor: 1 trotting, legs together, tail straight up; 2 trotting, legs apart; 3 running flat out, stretched long, ears back; 4 running flat out, legs gathered under it; 5 leaping through the air to the right; 6 curled up on nothing, facing left, enormously pleased with itself, one eye open, looking at us. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "sprinkler"
+size = "1536x1024"
+ask = "ANIMATION SHEET of a small brass LAWN SPRINKLER and its water, seen from the side, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row, the same scale in each cell, the little sprinkler always at the same spot at the bottom middle of its cell, with an empty margin, never touching a neighbor: 1 the sprinkler just poking its head up, no water; 2 first drops spitting out; 3 a big arc of pale blue cartoon water sweeping up and over to the LEFT; 4 the arc straight up like a fountain; 5 the big arc sweeping over to the RIGHT; 6 the last drops falling. The water is flat cel paint with inked outlines and droplets. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "parked"
+size = "1536x1024"
+ask = "TWO different small PARKED CARS, silly invented cartoon models that resemble no real car, with no badge, no logo, no writing and blank license plates, seen exactly from the side, both facing RIGHT, nobody in them, side by side in a strict grid of 2 columns and 1 row, the same scale, each whole inside its cell with a wide empty margin: 1 a tall narrow lilac box on small wheels, like a wardrobe with windows, a flat upright front and a flat back; 2 a long low olive-green wedge, dented, with one door of another color and a laundry basket tied to its roof. Perfectly flat pure bright green (#00FF00) background, no shadow on it, no line between the cells."
+
+[[drawing]]
+id = "car"
+size = "1536x1024"
+refs = ["human"]
+ask = "ANIMATION SHEET: a very small, round-shouldered, invented cartoon CAR, mustard yellow with one dent and one turquoise door, no badge, no logo, no writing, a blank license plate, seen exactly from the side, facing RIGHT, its only side window large and open so that its driver, the character of the attached picture, is clearly seen from the chest up at the wheel; 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor: 1 cruising, the driver humming happily; 2 the same but squashed low on its springs by a bump, the hat hopping; 3 braking in horror, nose down, tail up, the driver's mouth open and eyes wide; 4 LEAPING through the air like a horse over a fence, body stretched and bent like rubber, wheels dangling, the driver's hat flying up; 5 landed, squashed flat and wide like a frog, the driver dazed; 6 stopped, the driver beaming with pride. The character's hands are always in the thick mustard-yellow mittens (a rounded mitten with one thumb, no separate fingers), exactly two arms and two legs, never an extra one. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "oops"
+size = "1536x1024"
+refs = ["human", "car", "raccoon"]
+ask = "ANIMATION SHEET: harmless cartoon slapstick with the character, the yellow car and the raccoon of the attached pictures, 3 drawings in a strict grid of 3 columns and 1 row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor, the car seen exactly from the side facing RIGHT: 1 the car stopped, the dented garbage can stuck over its front like a muzzle, the driver astonished; 2 the same, and the raccoon now sits on the passenger side beside the driver, both looking at us, the raccoon delighted; 3 the same car without the garbage can and without the raccoon, wearing a whole round hedge like a wig, leaves everywhere, the driver looking out through the leaves, embarrassed. The character's hands are always in the thick mustard-yellow mittens (a rounded mitten with one thumb, no separate fingers), exactly two arms and two legs, never an extra one. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "carry"
+size = "1536x1024"
+refs = ["human"]
+ask = "ANIMATION SHEET: the same character in a WALK CYCLE seen exactly from the side, walking to the RIGHT, 8 consecutive drawings of one loop in a strict grid of 4 columns and 2 rows, read left to right, then the second row. The same size and hip height in each cell, whole figure inside its cell with an empty margin, never touching a neighbor. In both arms, against the chest, the character carries EVERYTHING AT ONCE, a teetering stack: at the bottom a flat closed pizza box, on it two thick plain red books, on them a big plain yellow bag of potato chips, and on top a teal soda can with no markings; the stack reaches up to the nose. Leaning back against the weight, knees bent, short hurried heavy steps, peering round the side of the stack: 1 near foot lands ahead; 2 weight sinks on the near leg; 3 far knee passes; 4 up on the toe; 5 far foot lands ahead; 6 weight sinks on the far leg; 7 near knee passes; 8 up on the toe. The character's hands are always in the thick mustard-yellow mittens (a rounded mitten with one thumb, no separate fingers), exactly two arms and two legs, never an extra one. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "load"
+size = "1536x1024"
+refs = ["human", "carry"]
+ask = "ANIMATION SHEET: the same character seen from the side, facing RIGHT, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor. In both arms, against the chest, the character carries EVERYTHING AT ONCE, a teetering stack: at the bottom a flat closed pizza box, on it two thick plain red books, on them a big plain yellow bag of potato chips, and on top a teal soda can with no markings; the stack reaches up to the nose. 1 stopped short, alarmed, staring at something on the ground to the right; 2 sprinting to the right with the stack held tight, body stretched long; 3 the whole stack leans dangerously over to the RIGHT, the character on one leg, horrified; 4 the character has thrown their weight to the LEFT and balances the stack on one foot like a circus artist, tongue out; 5 standing, pressing something unseen to the right with the tip of the nose, face stretched forward, eyes crossed, stack held low; 6 standing proudly with the whole stack, beaming, out of breath. The character's hands are always in the thick mustard-yellow mittens (a rounded mitten with one thumb, no separate fingers), exactly two arms and two legs, never an extra one. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "spill"
+size = "1536x1024"
+refs = ["human", "carry"]
+ask = "ANIMATION SHEET: harmless cartoon slapstick, the same character seen from the front, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor: 1 soaking wet, the big hair, hat and scarf hanging down flat and dripping, water running out of the bag of chips, holding the drooping wet stack; 2 the same, blinking, a thin jet of water squirting out of the hat's pompon; 3 the same, trying a brave little smile; 4 sitting on the ground in the middle of everything they carried, books open, pizza box upside down on the head like a roof, potato chips raining down; 5 the same, one chip landing on the nose; 6 the same, eating that chip, thoughtful. The character's hands are always in the thick mustard-yellow mittens (a rounded mitten with one thumb, no separate fingers), exactly two arms and two legs, never an extra one. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "socks"
+size = "1536x1024"
+refs = ["human"]
+ask = "ANIMATION SHEET: the same character, now indoors WITHOUT boots, in thick striped SOCKS, turquoise and orange, seen exactly from the side, walking to the RIGHT, 8 consecutive drawings of one loop of a cheerful sliding tiptoe WALK CYCLE in a strict grid of 4 columns and 2 rows, read left to right, then the second row. The same size and hip height in each cell, whole figure inside its cell with an empty margin, never touching a neighbor. Still in hat, scarf, jacket and mittens; carrying nothing but one big plain yellow bag of potato chips held up in the near mitten: 1 near foot lands ahead; 2 weight on the near leg; 3 far knee passes; 4 up on the toes; 5 far foot lands ahead; 6 weight on the far leg; 7 near knee passes; 8 up on the toes. The character's hands are always in the thick mustard-yellow mittens (a rounded mitten with one thumb, no separate fingers), exactly two arms and two legs, never an extra one. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "indoors"
+size = "1536x1024"
+refs = ["human", "socks"]
+ask = "ANIMATION SHEET: the same character indoors in thick striped turquoise and orange SOCKS without boots, in hat, scarf, jacket and mittens, carrying one big plain yellow bag of potato chips, seen from the side, facing RIGHT, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor: 1 stopped short on one foot, staring in terror at something small on the floor to the right; 2 LEAPING high to the right, legs split wide, body stretched, bag of chips held up like a torch; 3 landed on tiptoe, relieved; 4 DUCKED very low and flat, almost on the floor, hat pulled down with one mitten, eyes up; 5 running to the right for dear life, competitive, teeth clenched; 6 diving to the right through the air, behind first, about to land in a seat, gleeful. The character's hands are always in the thick mustard-yellow mittens (a rounded mitten with one thumb, no separate fingers), exactly two arms and two legs, never an extra one. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "ow"
+size = "1536x1024"
+refs = ["human", "socks"]
+ask = "ANIMATION SHEET: harmless cartoon slapstick, the same character indoors in thick striped turquoise and orange SOCKS without boots, in hat, scarf, jacket and mittens, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor: 1 hopping on one leg, holding the other foot in both mittens, mouth a tiny tight circle, cheeks puffed, trying not to scream; 2 the same hop, the scream coming out silently, face enormous; 3 seen from the side, facing right, standing stock-still, flattened face, just having walked into something with the forehead, hat pushed down over the glasses; 4 the same, swaying, dizzy, hat askew; 5 sitting on a tiny wobbly three-legged wooden stool much too small, knees up to the ears, seen from the front, resigned; 6 the same on the stool, looking to the right with envy. The character's hands are always in the thick mustard-yellow mittens (a rounded mitten with one thumb, no separate fingers), exactly two arms and two legs, never an extra one. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "seated"
+size = "1536x1024"
+refs = ["human", "home"]
+ask = "ANIMATION SHEET: the same character sitting in the red upholstered armchair of the attached picture of a room, the armchair and the character drawn together, seen from the side and slightly from the front, facing RIGHT, in striped turquoise and orange socks, 3 drawings in a strict grid of 3 columns and 1 row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 just landed, sunk deep into the cushion, legs in the air, a cloud of potato chips flying up; 2 settling, wriggling, a look of perfect bliss; 3 sitting forward, eyes shining behind the glasses with excitement, both mittens on the knees, ready to begin. The character's hands are always in the thick mustard-yellow mittens (a rounded mitten with one thumb, no separate fingers), exactly two arms and two legs, never an extra one. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "lamp"
+size = "1024x1024"
+ask = "One old kitchen lamp of yellow stained glass, shaped like a flower turned upside down, with one dent and a strip of tape on it, hanging from a long thin brass chain that runs straight up out of the top of the picture, seen exactly from the side, on a perfectly flat pure bright green (#00FF00) background with no shadow on it. The lamp fills only the lower third of the picture."
+
+# ---- The friends ----
+
+[[drawing]]
+id = "friends"
+size = "1536x1024"
+ask = "MODEL SHEET of three different characters on a plain flat light gray background, side by side, each once from the waist up, facing us, all ordinary, warm, slightly ridiculous human adults at a game evening among old friends: 1 the game master, about sixty, dark brown skin, a long silver braid, sharp amused eyebrows, half-moon glasses, a purple velvet bathrobe worn over a shirt as if it were a wizard's robe, sleeves much too long and covering the hands; 2 an enormous gentle person of forty with pale freckled skin, a huge ginger beard and a tiny knot of hair on top, an orange sweater with a pattern of small white zigzags, sleeves pulled down over the hands; 3 a lanky person of twenty-five with light brown skin, short black hair, a long thin neck, big ears, a gold paper crown and a dark blue hooded sweatshirt with nothing written on it, sleeves pulled down over the hands. Elastic, expressive, funny faces. Simple enough shapes to be drawn a thousand times."
+# The third friend was redesigned on 2026-12-27.
+edit_refs = []
+edit = "The attached model sheet again, the same three characters in the same places, the same size, style and light gray background. The game master on the left and the bearded one in the middle are unchanged. ONLY the lanky one on the right is REPLACED by a new design of the same person's build, still in the navy blue hooded sweatshirt with both hands hidden in the sleeves, laughing: a cheerful adult with short curly COPPER-BLOND hair, a round button nose, big ears, freckles and light brown skin, wearing a dented steel kitchen COLANDER upside down as a helmet, its two handles sticking out at the sides. No crown of any kind, no black hair, no long pointed nose, no half-closed eyes. A fresh, original cartoon person who resembles no existing character."
+
+[[drawing]]
+id = "kitchen"
+size = "1536x1024"
+refs = ["home"]
+ask = "BACKGROUND PAINTING only, with no people, no animals, no table and no chairs: rich gouache, painterly, no ink outlines. The kitchen of the attached picture seen straight from the front, like a stage: a warm plaster wall with a night-blue window in the middle, shelves with jars and plants, copper pans, green cupboards, and in the upper middle a hanging lamp of yellow glass throwing a pool of golden light; the lower third is a plain warm wooden floor in soft shadow. The middle is empty and clear. No writing."
+
+[[drawing]]
+id = "company"
+size = "1536x1024"
+refs = ["friends"]
+ask = "ANIMATION SHEET: the three friends of the attached model sheet (the game master with the silver braid and the purple bathrobe, the enormous bearded one in the orange sweater, the lanky one with the paper crown) sitting close together behind a big round wooden table seen from the front and slightly above, in front of them, hiding them from the waist down; on it a bowl of potato chips, dice, a sheet of graph paper, a low folding screen of plain brown cardboard in front of the game master. 4 drawings in a strict grid of 2 columns and 2 rows, read left to right, then the second row, the same scale and the same table in the same place in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 the bearded one tells a story, the other two listen, amused; 2 the crowned one answers, the bearded one roars with laughter; 3 all three have turned to look to the LEFT of the picture, delighted, eyebrows up, a friend has come in; 4 all three laugh until they cry, looking to the LEFT. They are all adults with correct human anatomy. Their hands stay out of sight: under the table, behind the cardboard screen, or completely inside long woolen sleeves that cover the fingers. No one has an extra arm. Nobody wears green. Perfectly flat pure bright green (#00FF00) background, no shadows on it."
+edit_refs = ["friends"]
+edit = "The FIRST attached picture again, EXACTLY: the same people in the same places at the same size with the same poses, faces and clothes, the same table and things, the same number of drawings in the same places, the same empty margins, the same perfectly flat pure bright green background (#00FF00). Only this is changed: the lanky person in the navy blue hooded sweatshirt (who had black hair, a long pointed nose and a yellow paper crown) is now the person at the RIGHT of the second attached picture: short curly COPPER-BLOND hair, a round button nose, freckles, big ears, and a dented steel kitchen COLANDER upside down on the head as a helmet, its two handles sticking out at the sides. The pose, the size, the place and the expression stay what they were (in each of the drawings). No crown is left anywhere in the picture. Nobody has black hair. Every hand that can be seen has four fingers and one thumb."
+
+[[drawing]]
+id = "party"
+size = "1536x1024"
+refs = ["friends", "seated"]
+ask = "ONE finished drawing that fills the width of the picture, whole, with an empty margin all round: a big round wooden table seen from the front and slightly above, in front of them, hiding them from the waist down; on it a bowl of potato chips, dice, a sheet of graph paper, a low folding screen of plain brown cardboard in front of the game master, two plain teal soda cans and an open pizza box, and a fluffy orange tabby cat asleep on the table at the right. Around the far side of the table, from left to right: the character with the mustard-yellow hat, glasses, red scarf and mustard-yellow MITTENS in the red armchair of the attached picture; then the three friends of the attached model sheet (the game master with the silver braid and the purple bathrobe, the enormous bearded one in the orange sweater, the lanky one with the paper crown), the game master in the middle. They are all adults with correct human anatomy. Their hands stay out of sight: under the table, behind the cardboard screen, or completely inside long woolen sleeves that cover the fingers. No one has an extra arm. Nobody wears green. All are smiling at each other in expectation; the game master, with great ceremony, looks at us over the half-moon glasses. Perfectly flat pure bright green (#00FF00) background, no shadows on it."
+edit_refs = ["friends"]
+edit = "The FIRST attached picture again, EXACTLY: the same people in the same places at the same size with the same poses, faces and clothes, the same table and things, the same number of drawings in the same places, the same empty margins, the same perfectly flat pure bright green background (#00FF00). Only this is changed: the lanky person in the navy blue hooded sweatshirt (who had black hair, a long pointed nose and a yellow paper crown) is now the person at the RIGHT of the second attached picture: short curly COPPER-BLOND hair, a round button nose, freckles, big ears, and a dented steel kitchen COLANDER upside down on the head as a helmet, its two handles sticking out at the sides. The pose, the size, the place and the expression stay what they were. No crown is left anywhere in the picture. Nobody has black hair. Every hand that can be seen has four fingers and one thumb."
+
+[[drawing]]
+id = "party-hush"
+size = "1536x1024"
+refs = ["party", "friends"]
+ask = "Exactly the attached first picture again, the same people in the same places, the same table and things, the same size and position, with only their poses and faces changed: the game master leans far forward over the cardboard screen, eyebrows raised, whispering something terrible; the other three lean in with enormous eyes; the cat sleeps. They are all adults with correct human anatomy. Their hands stay out of sight: under the table, behind the cardboard screen, or completely inside long woolen sleeves that cover the fingers. No one has an extra arm. Nobody wears green. Perfectly flat pure bright green (#00FF00) background, no shadows on it."
+edit_refs = ["friends"]
+edit = "The FIRST attached picture again, EXACTLY: the same people in the same places at the same size with the same poses, faces and clothes, the same table and things, the same number of drawings in the same places, the same empty margins, the same perfectly flat pure bright green background (#00FF00). Only this is changed: the lanky person in the navy blue hooded sweatshirt (who had black hair, a long pointed nose and a yellow paper crown) is now the person at the RIGHT of the second attached picture: short curly COPPER-BLOND hair, a round button nose, freckles, big ears, and a dented steel kitchen COLANDER upside down on the head as a helmet, its two handles sticking out at the sides. The pose, the size, the place and the expression stay what they were. No crown is left anywhere in the picture. Nobody has black hair. Every hand that can be seen has four fingers and one thumb."
+
+[[drawing]]
+id = "party-roar"
+size = "1536x1024"
+refs = ["party", "friends"]
+ask = "Exactly the attached first picture again, the same people in the same places, the same table and things, the same size and position, with only their poses and faces changed: all four throw back their heads and laugh until they cry, chips jump in the bowl; the cat has opened one eye, annoyed. The clothes keep their exact colors: the jacket of the one in the mustard-yellow hat stays dark TEAL GREEN (#1F6B60), never blue. They are all adults with correct human anatomy. Their hands stay out of sight: under the table, behind the cardboard screen, or completely inside long woolen sleeves that cover the fingers. No one has an extra arm. Nobody wears green. Perfectly flat pure bright green (#00FF00) background, no shadows on it."
+edit_refs = ["friends"]
+edit = "The FIRST attached picture again, EXACTLY: the same people in the same places at the same size with the same poses, faces and clothes, the same table and things, the same number of drawings in the same places, the same empty margins, the same perfectly flat pure bright green background (#00FF00). Only this is changed: the lanky person in the navy blue hooded sweatshirt (who had black hair, a long pointed nose and a yellow paper crown) is now the person at the RIGHT of the second attached picture: short curly COPPER-BLOND hair, a round button nose, freckles, big ears, and a dented steel kitchen COLANDER upside down on the head as a helmet, its two handles sticking out at the sides. The pose, the size, the place and the expression stay what they were. No crown is left anywhere in the picture. Nobody has black hair. Every hand that can be seen has four fingers and one thumb."
+
+# ---- The bridge of chips ----
+
+[[drawing]]
+id = "chasm"
+size = "1536x1024"
+ask = "BACKGROUND PAINTING only, with no characters: rich gouache, painterly, no ink outlines. Deep inside a gothic castle, an enormous chasm between two stone ledges, seen exactly from the side like a stage. The LEFT ledge fills the picture's left edge: its flat top is at two thirds of the picture's height and it reaches in for one sixth of the width. The RIGHT ledge is its mirror image, at exactly the same height and just as wide. Each ends in a sheer crumbling cliff that goes down out of the picture, and there is a torch on a post on each. Between them there is NOTHING: no bridge, no rope, no stones, only deep air, with far purple arches and pillars going down and down into teal mist, and at the very bottom of the picture a faint creamy white glow, as of a lake of thick cream far below. Above, the ceiling is missing, open to a warm, enormous, blurry darkness. Purple and teal shadows, warm torchlight. The whole middle is empty and clear."
+
+[[drawing]]
+id = "chip"
+size = "1536x1024"
+ask = "PROP SHEET: ridged golden potato chips as stepping stones, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row, each centered in its cell with a wide empty margin. Each is one large potato chip lying flat, seen from the side and very slightly from above, so that it looks like a wide, thin, slightly curved plank, about four times as wide as high, with a few brown toasted spots and salt grains: 1 whole, gently saddle-shaped; 2 whole, another shape; 3 whole, a third shape, with one folded edge; 4 like the first but with a long black zigzag crack across its middle; 5 broken into two halves that tip apart and downward in the middle; 6 five or six falling pieces and crumbs, loosely spread. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "hand-nails"
+size = "1536x1024"
+refs = ["party"]
+ask = "Not the people in the attached picture, only the arm of one of them, huge, in the same inks and colors: ANIMATION SHEET of the RIGHT HAND AND FOREARM of the one with the big red beard, in the same sleeve as in the picture, reaching STRAIGHT DOWN from above to take a snack. 3 drawings in ONE row of 3 tall cells, read left to right. In each the sleeve comes in through the top edge of the picture and the hand is in the lower half of its cell, with an empty margin at the sides and below, never touching a neighbor. The same size in each. It is a correct human hand with one thumb and four fingers, neither more nor fewer, and all the joints bend the right way: 1 open, coming down, the thumb and the four fingers spread like a claw crane; 2 delicately holding ONE large ridged golden potato chip flat, level, by its edge, between the thumb in front and the fingertips behind; 3 the thumb and fingertips closed together, empty, with a few crumbs. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "hand"
+size = "1536x1024"
+refs = ["hand-nails"]
+ask = "EDIT the attached sheet, and change ONE thing only: the FINGERNAILS. We see the palm side of this hand, and there are no nails on the palm side of a finger. In the first drawing remove the nails from the thumb and all four fingers, and paint smooth, rounded fingertip pads there. In the second and the third remove the nails from the fingers, and leave the one on the thumb. Everything else stays exactly as it is, in the same place, at the same size: the three arms and sleeves, the shapes of the hands with one thumb and four fingers each, the lines, the colors, the potato chip, the crumbs and the flat pure bright green (#00FF00) background."
+
+[[drawing]]
+id = "crunch"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character seen from the side, facing RIGHT, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor. He has to cross something that makes a terrible noise: 1 standing on his back foot and leaning far back, he stretches the other leg out ahead and lets just the tip of the boot down, as if into cold water, eyes shut tight; 2 frozen stiff on both feet because of the noise he just made: shoulders up to his ears, all his hair and his tail straight up, eyes enormous, teeth gritted, arms rigid; 3 bent over double, wagging a finger at his own boot and with the other hand laying a finger on his lips: shush; 4 crouched like a spring, about to leap, arms back, looking ahead; 5 leaping to the RIGHT, stretched very long, arms and front leg reaching ahead, cloak streaming behind; 6 landed in a deep squat on both feet, arms spread wide, cheeks puffed out, not daring to breathe. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "dipped"
+size = "1536x1024"
+refs = ["lord-b", "hand"]
+ask = "The first attached picture is the character, the second is a giant hand and its sleeve. ANIMATION SHEET, harmless cartoon slapstick: the giant hand has scooped him up out of a lake of onion dip with a potato chip. 3 drawings in ONE row of 3 tall cells, read left to right. In each the giant sleeve comes in through the top edge of the picture, and the giant hand, a correct human hand with one thumb and four fingers, holds one huge curved golden potato chip like a spoon by its left edge. On the chip is a great heap of thick creamy white dip with specks of herbs and onion, and in the heap, up to his chest, sits the character, small, drenched in white dip, with dip on his horns and on the tips of his mustache. The same scale and place in each, with an empty margin at the sides and below. Only he changes: 1 arms folded, staring at us, completely resigned; 2 he licks a bit of dip off one finger, eyebrows up; 3 he points one finger up to object, mouth open. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+# ---- The soda ----
+
+[[drawing]]
+id = "well"
+size = "1536x1024"
+ask = "BACKGROUND PAINTING only, with no characters: rich gouache, painterly, no ink outlines. The round ground floor of a tall, narrow, empty castle tower, seen from the front like a stage. In the middle of the stone floor, exactly in the center of the picture, stands a low round stone well, as wide as one quarter of the picture, its rim at three quarters of the picture's height; the well is open and a teal glow comes up out of it. An open archway at the far left. Two torches on the walls. Curved walls of purple stone go up out of the picture, with a narrow stair winding up along them. Purple and teal shadows, warm torchlight. The floor in front and the air above the well are empty and clear."
+
+[[drawing]]
+id = "shaft"
+size = "1024x1536"
+ask = "BACKGROUND PAINTING only, with no characters: rich gouache, painterly, no ink outlines. Portrait format. The inside of a very tall, narrow round castle tower, looking straight at its far wall, exactly from the side, with NO floor and NO ceiling in sight: only the curved wall of big purple stones, going on above and below. At the left and right edges the wall curves toward us and is dark. Here and there a small arched window with moonlight, a torch in a bracket, a crack, a tuft of moss. The top and the bottom of the picture have only plain stones, evenly lit, so that the picture could be repeated one above the other. The whole middle is clear. Purple and teal shadows, warm torchlight."
+
+[[drawing]]
+id = "attic"
+size = "1536x1024"
+ask = "BACKGROUND PAINTING only, with no characters: rich gouache, painterly, no ink outlines. The very top room of a round castle tower, INSIDE, right under its pointed roof, seen from the front: overhead a tall cone of heavy dark wooden rafters that meet in a point at the top center of the picture, and below them a round wall of purple stone with a row of open arched windows with a deep blue night sky and stars. At the bottom, a ring of stone floor with a huge round hole in the middle, from which a teal glow comes up. Cobwebs, one torch at the left and one at the right. The whole middle is empty and clear."
+
+[[drawing]]
+id = "open"
+size = "1536x1024"
+refs = ["attic"]
+ask = "BACKGROUND PAINTING only, with no characters: rich gouache, painterly, no ink outlines. The same place as in the attached picture, the same wall, the same windows, the same floor with the round hole and the same view, but the WHOLE ROOF IS GONE, blown away: above the wall, whose top edge is now ragged and broken like battlements, there is nothing but an immense night sky, deep blue and violet, with a huge round moon at the upper right, stars, and long moonlit clouds. A few broken rafters stick up at the edges, and a little teal foam lies on the floor. The whole middle is empty and clear."
+
+[[drawing]]
+id = "thirsty"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character seen from the side, facing RIGHT, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor: 1 staggering with thirst, tongue hanging out as far as his belt, one hand at his throat; 2 he has seen something wonderful: hands clasped, eyes shining, tongue still out; 3 bending far down and forward with one hand behind his ear, listening to something low in front of him; 4 he straightens up in alarm, hair on end, looking down; 5 leaping up and to the right with both knees pulled up, arms in the air; 6 blown straight upward, stretched very long, cloak over his head, boots together. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "surf"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character RIDING UPWARD, standing on a giant red metal crown bottle cap that lies upside down, like a round shallow boat with a zigzag rim, seen from the side and slightly from above. The cap is the same in each drawing, plain red outside and silver inside, with no writing. 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor: 1 standing like a surfer, knees bent, arms out, thrilled and terrified; 2 the same, swaying the other way, cloak blown up; 3 flat on his belly in the cap, hands over his horns, only his behind sticking up; 4 leaning far over to the LEFT on one leg, arms wheeling; 5 mouth wide open by mistake, swallowing a splash of teal soda; 6 standing stiffly with both cheeks and his belly round and full, eyes crossed, one hand over his mouth, one small bubble. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "swell"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET, harmless cartoon slapstick: the same character, seen from the front, has swallowed far too much soda and is swelling up like a balloon. 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor: 1 his belly is as round as a ball, he pats it, worried; 2 his whole body is a large ball, with his arms and legs sticking out; 3 he is a perfect enormous round balloon in striped tights and belt, with tiny hands, tiny boots, his head on top and the cloak like a bib behind, floating, amazed; 4 the same balloon, lips pressed together with all his might, face dark red, eyes bulging; 5 the greatest burp in the world: mouth open wider than his head, straight up, body half shrunk, cloak and mustache blown back; 6 quite empty and thin as a noodle again, swaying on his feet, dizzy, blissful smile, one last small bubble at his lips. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "bang"
+size = "1536x1024"
+refs = ["lord-b", "swell"]
+ask = "ANIMATION SHEET, harmless cartoon slapstick with no blood, no flesh and no body parts: the same character has swallowed far too much soda, held it in, and POPS LIKE A BALLOON. 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row. The same scale in each cell, everything inside its cell with an empty margin, never touching a neighbor: 1 the enormous round balloon of him, exactly as in drawing 4 of the attached swelling sheet, but at the very last moment: the seams of his clothes splitting, two thin jets of steam from his ears, cheeks huge, eyes crossed, sweat drops; 2 the BANG: a colossal round comic explosion of pale foam, TEAL-BLUE soda (#1FA3B5) and gold stars, spiky and bursting outward, and nothing of him to be seen in it; 3 the same explosion thinner and wider, breaking up into curls of foam, bubbles and drops; 4 his two pointed boots standing neatly side by side, quite empty, with a thin curl of smoke rising from each; 5 the same two boots, and out of the top of each looks ONE round pale eye with a tiny pupil, astonished; 6 only his magnificent curled black mustache, alone, seen from the front, large, with nothing else. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "bits"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "PROP SHEET of the empty clothes of the attached character, flying through the air, with nobody in them and no body parts: 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row, each centered in its cell with a wide empty margin, never touching a neighbor: 1 the long midnight-blue cloak with its orange lining and spiked collar, spread out and tumbling; 2 one empty gray glove, limp, fluttering; 3 the striped tights, empty, legs flapping like a flag; 4 one of his tall curved antelope horns, whole and clean, like a drinking horn; 5 the small breastplate, empty; 6 the belt, uncoiled like a ribbon. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "laundry"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET, harmless cartoon slapstick: a heavy round wooden beam goes straight across each cell, a little above the middle, and the same character hangs folded over it at the waist like wet laundry, soaked, dripping with teal soda. 3 drawings in ONE row of 3 tall cells, read left to right, the same scale and place in each; the beam ends inside its cell at both sides, with an empty margin, never touching a neighbor: 1 limp, arms and legs hanging, horns drooping, eyes shut; 2 he lifts his head and looks at us, one eyebrow up; 3 he hiccups, and a bubble comes out. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "fizz"
+size = "1536x1024"
+ask = "ANIMATION SHEET of the foaming top of a mighty geyser of TEAL-BLUE soda (#1FA3B5), 6 consecutive drawings of one loop in a strict grid of 3 columns and 2 rows, read left to right, then the second row: a broad column of teal soda that comes straight up from the bottom edge of its cell and ends in a wide, billowing crown of pale foam, with bubbles and flying drops, boiling and changing shape from drawing to drawing. The same height and width in each, centered, with an empty margin at the sides and above, never touching a neighbor. The soda is clearly blue, not green. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "lid"
+size = "1536x1024"
+ask = "PROP SHEET, 2 drawings side by side in one row, each centered in its cell with a wide empty margin: 1 a giant red metal crown bottle cap lying closed on top of something, seen from the side and slightly from above, zigzag rim down, plain red, no writing; 2 the same cap with thin jets of TEAL-BLUE soda (#1FA3B5) hissing out from under its rim on all sides, trembling. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "borrow"
+size = "1536x1024"
+ask = "ANIMATION SHEET of one small, slender, very beautiful LEFT HAND AND FOREARM of marble-white skin, in a wide white silk sleeve with delicate gold embroidery and a lace cuff, reaching in from the RIGHT edge of its cell toward the left. 2 drawings side by side in one row, the same scale in each. It is a correct human hand with one thumb and four fingers, neither more nor fewer, all the joints bending the right way, and no nails on the palm side: 1 reaching out, fingers daintily spread, about to pick something up; 2 holding a large red metal crown bottle cap, plain, no writing, by its rim between the thumb and the fingertips. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "beam"
+size = "1536x1024"
+ask = "PROP, one drawing: one heavy, old, dark brown wooden beam lying exactly level from the left margin to the right margin, seen from the side, thick as a tree, with knots, two iron bands and a cobweb. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "spire"
+size = "1024x1024"
+ask = "PROP, one drawing: the whole pointed cone-shaped roof of a round castle tower, blown off and flying, tilted, seen from below: dark blue slates, a gold weathervane shaped like a bat on the tip, broken rafters sticking out underneath, some slates flying off. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "guzzle"
+size = "1536x1024"
+refs = ["surf"]
+ask = "ANIMATION SHEET: the same character on the same upside-down red bottle cap, seen from the side, at exactly the same scale as in the attached sheet. 2 drawings side by side in one row, whole figure inside its cell with an empty margin, never touching a neighbor. In both his knees are bent, his arms are flung out, and his head is thrown right back so that his face points straight UP at the sky, with his mouth stretched open like a funnel: 1 a thick column of bright TEAL-BLUE soda (#1FA3B5) falls straight DOWN from the top edge of the cell into his open mouth, his eyes bulge with surprise, and drops bounce off his chin; 2 the same column still pouring down into his mouth, his cheeks and throat now swollen round with it, his belly beginning to bulge, his eyes squeezed shut. Nothing comes out of his mouth. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+# ---- The little brother ----
+
+[[drawing]]
+id = "boy"
+size = "1536x1024"
+refs = ["friends"]
+ask = "MODEL SHEET of one character on a plain flat light gray background: the same small boy three times: front view full body, side view full body, and a large drawing of his head and shoulders from the front, grinning. He is six years old, the little brother of the lanky person with the paper crown in the attached picture, and it shows: the same light brown skin as in the picture (a natural warm tan, not orange), a soft round face with full cheeks, a small button nose, small neat ears, short black straight hair sticking up at the back as if he had just got out of bed, a gap where ONE front tooth was, large dark shining eyes with lively brows, a little strawberry jam at the corner of his mouth; he looks like a real, sweet, clever child, not like a caricature; on his head a crown that he has folded himself out of newspaper gray paper, much too large, with nothing readable on it; plain sky blue flannel pajamas, buttoned wrongly, with white cuffs and one big breast pocket; bare feet. Entirely innocent, adorable and unstoppable. Two arms, two legs, one thumb and four fingers on each hand, exactly five toes on each foot, correct human anatomy. Simple enough shapes to be drawn a thousand times."
+edit_refs = ["friends"]
+edit = "The FIRST attached model sheet again, EXACTLY: the same small boy, six years old, the same three drawings in the same places, the same poses, the same blue pajamas and expressions, the same flat light gray background. Only this is changed: he is the little brother of the person at the RIGHT of the second attached picture, and it shows: the same kind of messy, curly COPPER-BLOND hair, a round button nose and freckles; and in place of the folded gray paper crown he wears a small dented steel STRAINER, full of holes, upside down on his head as a helmet, a little too large for him, its one long handle sticking out to one side. No crown, no black hair."
+
+[[drawing]]
+id = "sky"
+size = "1536x1024"
+refs = ["open"]
+ask = "BACKGROUND PAINTING only, with no characters: rich gouache, painterly, no ink outlines. High up in an immense night sky, deep blue and violet: heaps of moonlit clouds like mountains, stars, and very far below, tiny, the towers of a castle and a winding river. No moon in the picture. The middle is empty and clear."
+
+[[drawing]]
+id = "brother"
+size = "1536x1024"
+refs = ["boy"]
+ask = "ANIMATION SHEET: only the head, the paper crown and the shoulders of the little boy of the attached model sheet, enormous, seen from the front, as if he looked over a wall down at something very small in front of him; the drawing ends in a straight cut at the chest, at the bottom of the cell. No hands and no arms in the picture. 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the next row, the same scale in each cell, with an empty margin, never touching a neighbor: 1 eyes round with wonder, mouth a small o; 2 the happiest grin in the world, gap in his teeth; 3 doubtful, head tilted, one eye squeezed shut, looking very closely; 4 cheeks blown up and lips fluttering, making the noise of an engine, a few drops flying; 5 caught: shoulders up, eyes looking far to the RIGHT, a very innocent smile; 6 a huge yawn, eyes shut. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+edit_refs = ["boy"]
+edit = "The FIRST attached picture again, EXACTLY: the same people in the same places at the same size with the same poses, faces and clothes, the same table and things, the same number of drawings in the same places, the same empty margins, the same perfectly flat pure bright green background (#00FF00). Only this is changed: The little boy in the blue pajamas (who had black hair and a folded gray paper crown) is now the little boy of the second attached picture: messy COPPER-BLOND curls, a round button nose, freckles, and a small dented steel STRAINER, full of holes, upside down on his head as a helmet, its long handle sticking out to one side. In each of the drawings. His pose, size, place and expression stay what they were. No crown is left anywhere in the picture. Nobody has black hair. Every hand that can be seen has four fingers and one thumb."
+
+[[drawing]]
+id = "toy"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the red demon in the blue cloak of the attached sheet, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the next row, the same scale in each cell, with an empty margin, never touching a neighbor: 1 he pretends to be a painted toy figure: perfectly stiff, one fist on his hip and the other arm straight up, a fixed painted smile, round painted eyes, glossy highlights as on enamel paint, both boots on a small round black base; 2 exactly the same, but only his eyes look fearfully to one side and one drop of sweat runs down; 3 falling through the air on his back, arms and legs up, mouth open; 4 hanging from his own cloak, which he holds by two corners over his head with both hands and which has filled with air like a round orange parachute, knees together, amazed; 5 the same, swinging to the other side, delighted, legs crossed; 6 standing, waving shyly with one hand held low, a small touched smile. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "pinch"
+size = "1536x1024"
+refs = ["boy", "lord-b"]
+ask = "ANIMATION SHEET, 2 drawings side by side in one row, the same scale in each, with an empty margin at the sides: one enormous hand of the little boy of the attached model sheet comes straight DOWN out of the top edge of the cell, forearm vertical, and holds tiny the red demon in the blue cloak of the attached sheet of the other attached sheet, as small as the hand is long, by the back of his collar between thumb and forefinger. It is a correct small human hand with one thumb and four fingers, neither more nor fewer, bending the right way, no nails on the palm side; the sleeve is plain sky blue flannel with a white cuff and nothing on it. 1 he is stiff as a toy figure, one fist on his hip and one arm straight up, with a fixed painted smile, boots on a small round black base; 2 he screams and kicks with his arms and legs in all directions. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "flown-three"
+size = "1536x1024"
+refs = ["boy", "lord-b"]
+ask = "ANIMATION SHEET: one large hand of the little boy of the attached model sheet comes straight UP out of the bottom edge of the cell, forearm vertical and in the middle of the cell, and holds the red demon in the blue cloak of the attached sheet of the other attached sheet round the waist in its fist, as a child holds a toy hero that can fly; he lies level in the air, seen from the side, his head to the RIGHT, his boots and his streaming cloak to the left. It is a correct small human hand with one thumb and four fingers, neither more nor fewer, bending the right way, no nails on the palm side; the sleeve is plain sky blue flannel with a white cuff and nothing on it. The hand and sleeve are the same and in the same place in each drawing. 3 drawings in a strict grid of 3 columns and 1 rows, read left to right, then the next row, the same scale in each cell, with an empty margin, never touching a neighbor: 1 he is terrified, arms and legs out stiff, eyes huge; 2 he is thrilled, both fists stretched out ahead like a hero, laughing; 3 he bends his whole upper body and his head far DOWN out of the way, arms over his horns. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "flown"
+size = "1536x1024"
+refs = ["flown-three"]
+ask = "Exactly the attached sheet again: the same three drawings in the same places at the same size, the same character in the same three poses, the same sleeve, the same colors, on the same background, with ONE correction in all three: the child's fist must be a correct human fist. It is a left fist seen from the front, held upright: the thumb lies across at the left, and at the right the FOUR curled fingers are stacked one above the other, index, middle, ring and little finger, each clearly separate, getting a little smaller downward. Count them: one, two, three, four, and the thumb. (In the attached sheet there are only three.) Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells."
+
+[[drawing]]
+id = "dino"
+size = "1536x1024"
+refs = ["boy", "lord-b"]
+ask = "ANIMATION SHEET: one large hand of the little boy of the attached model sheet comes straight UP out of the bottom edge of the cell, forearm vertical, and holds a shiny plastic toy dinosaur by its belly: bright ORANGE with yellow stripes, big silly teeth, tiny arms, seen from the side, its head to the LEFT. It is a correct small human hand with one thumb and four fingers, neither more nor fewer, bending the right way, no nails on the palm side; the sleeve is plain sky blue flannel with a white cuff and nothing on it. 2 drawings side by side in one row, the same scale in each, with an empty margin at the sides: 1 its mouth is wide open; 2 its mouth is shut, and out of it, on the left, stick two striped legs in pointed black boots and an arrow-tipped red tail. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "dinosaur"
+size = "1024x1024"
+refs = ["dino"]
+ask = "PROP, one drawing: exactly the plastic toy dinosaur of the attached picture, with its mouth open, standing by itself on its two feet, seen from the side, its head to the left, with no hand. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "slipper"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "PROP SHEET, 2 drawings side by side in one row, the same scale, with a wide empty margin: one enormous old bedroom slipper of plum purple felt with a gray fluffy lining, seen from the side, its opening up: 1 out of the opening stick, upside down, two thin legs in striped tights with pointed black boots, and an arrow-tipped red tail; 2 the red demon in the blue cloak of the attached sheet looks out of the opening, upright, arms folded on its edge, deeply insulted, a piece of gray fluff on one horn. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "sleeve"
+size = "1536x1024"
+refs = ["friends"]
+ask = "PROP, one drawing: one very wide, very long sleeve of a purple velvet bathrobe, as in the attached picture on the person with the silver braid, reaching in from the RIGHT edge of the picture to the left and then bending at the wrist, so that its long empty end hangs over and points sternly back to the RIGHT. The hand is completely hidden inside the sleeve: no fingers and no skin can be seen. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "pocket"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "PAINTING that fills the whole picture, in the style of an animated film's drawing, inked outlines and flat color: very close, the breast pocket of a pair of plain sky blue flannel pajamas, as big as the picture, the weave and big stitches to be seen, one large white button above it. Out of the pocket look: in the middle, up to his chest, tiny the red demon in the blue cloak of the attached sheet, arms folded, deeply insulted, a thread on his horn; to the left of him a glass marble as big as he is; to the right half a chocolate chip cookie and a lollipop stick; crumbs."
+
+# ---- The bricks ----
+
+[[drawing]]
+id = "bricks"
+size = "1536x1024"
+refs = ["chasm"]
+ask = "BACKGROUND PAINTING only, with no characters, in exactly the painting style of the attached picture: rich gouache, painterly, no ink outlines. A solemn, enormous castle hall by night, seen from the side at eye level, as for an ancient trial of courage. THE FLOOR IS IN THE LOWEST QUARTER OF THE PICTURE: at the far left and at the far right a low flat stone step, each one sixth of the picture wide, and between them, going right across the picture near its bottom edge, a long shallow bed of hundreds of small shiny plastic toy building blocks in red, yellow, blue, white and orange, each with rows of round knobs on top, of different lengths, with no writing on them. They lie where one would expect glowing coals, and they glow from below like embers, with sparks and heat rising. Nothing is below the bed but the front edge of the stone floor. The UPPER THREE QUARTERS of the picture are the dim, empty back wall of the hall with tall pointed arches in purple and teal shadow, and iron braziers with flames standing far to the left and far to the right. The whole middle of the picture is empty and clear."
+
+[[drawing]]
+id = "firewalk"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character, but BAREFOOT: no boots, his striped tights end above the ankle, and he has large, bony, bare brick-red feet with four long toes each. Seen from the side, walking to the RIGHT. 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the second row, the same scale in each cell, whole figure inside its cell with an empty margin, never touching a neighbor. No blocks on the floor: 1 standing with great dignity, eyes closed, palms pressed together before his chest like a wise man before a trial of fire; 2 stepping down with his front foot on something terribly painful, whole body gone stiff, eyes bulging, both hands clapped over his own mouth so as not to scream; 3 the other foot in front, the face dark red, tears flying, lips pressed together, hair on end, fists clenched at his sides; 4 standing on the tips of two toes of one foot, the other leg drawn up high, arms up like a dancer, silently weeping, smiling bravely; 5 a high leap to the right, knees up, both hands still over his mouth; 6 arrived: standing on one leg and looking under his other foot, to the sole of which are stuck three small plastic toy building blocks with round knobs, one red, one yellow, one blue. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "bricked"
+size = "1536x1024"
+refs = ["lord-b", "firewalk"]
+ask = "ANIMATION SHEET: the same character BAREFOOT as in the second attached sheet, 2 drawings side by side in one row, the same scale, with an empty margin: 1 he has fallen flat on his face onto a low heap of small shiny plastic toy building blocks in red, yellow, blue, white and orange, each with rows of round knobs on top, of different lengths, with no writing on them, seen from the side, arms and legs stretched out, his mouth open in the loudest scream in the world, tongue out, tears flying; 2 he sits on the same heap with folded arms, gravely insulted, with blocks stuck to his cheek, his forehead, one horn and both soles, and the round dents of knobs all over his face. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+# ---- The second half ----
+
+[[drawing]]
+id = "angel"
+size = "1536x1024"
+refs = ["lord-b", "borrow"]
+ask = "MODEL SHEET of one character on a plain flat light gray background: the same character three times, full body: front view, side view facing left, and three-quarter view leaning forward sweetly. She is an angel as lovely as a figure in a church window, and she is the rival of the demon in the attached sheet, so she is drawn in the same inked style and as tall as he is: a calm, perfect, heart-shaped face with pale marble skin and a small serene smile that never changes, large clear light-blue eyes, long pale-gold hair in soft waves, a thin gold halo, two white wings; a floor-length gown of white silk with panels of rose, sky blue and gold like stained glass, very wide long sleeves with gold embroidery and lace cuffs, wide enough to hide anything; white satin shoes. Behind her ear a chewed blue pen cap. Nothing sinister at first sight. Her hands are slender, correct human hands: one thumb and four fingers each, never more or fewer. Simple enough shapes to be drawn a thousand times."
+
+[[drawing]]
+id = "hero"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET of a new character in the same inked style as the attached sheet, a rival-free, enormously brave demon KNIGHT as a teenager would imagine one: broad as a wardrobe, blue-gray skin, two short white bull horns through a polished gold helmet with a red plume, a square chin, a blinding smile, shining gold armor with a sun on the chest, a short white cape, big four-fingered hands in red leather gloves. 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 heroic: one fist on his hip, chin up; 2 kneeling on one knee, both hands holding the end of a thick rope that goes straight down out of the cell's bottom edge, straining, confident smile; 3 the same, but yawning enormously, eyes shut; 4 standing, looking at a tiny sundial strapped to his wrist, shocked; 5 standing, waving goodbye with a sweet sleepy smile, a small old teddy bear under his other arm; 6 walking to the right on tiptoe, finger on his lips, a ring of keys in his other hand. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "guest"
+size = "1536x1024"
+refs = ["watcher", "human"]
+ask = "MODEL SHEET in the inked animation style of the second attached picture (dark ink outlines, flat cel paint) of the character in the first attached picture, who is painted there softly: the same kind, heavy, shy, middle-aged demon, drawn full body, four times on a plain flat light gray background: front view, three-quarter view, side view facing right, and standing with hunched shoulders, very nervous. He has the same face: reddish-brown skin, big nose, thick dark eyebrows, pointed ears, untidy dark gray hair, half-moon reading glasses low on his nose; a gray-brown knitted cardigan with a breast pocket with a blue and gold pen in it, a white shirt, brown corduroy trousers, big polished brown shoes. On his head a home-made wine-red WOOLLY HAT with a pompom, pulled down over his two short horns, so that it has two plain bumps. Hands with one thumb and four fingers each, never more or fewer. Large and heavy, but moving as if he were afraid of breaking something. Simple enough shapes to be drawn a thousand times."
+
+[[drawing]]
+id = "counter"
+size = "1536x1024"
+refs = ["kitchen"]
+ask = "BACKGROUND PAINTING only, with no characters: rich gouache, painterly, no ink outlines. The same cozy kitchen as in the attached picture, on another evening, its other side: from left to right a low table edge out of the picture, a long wooden counter with a sink and hanging pans, and an empty space of bare wall at the right, one quarter of the picture wide, where a refrigerator would stand; a wide clear wooden floor in front, its middle at seven eighths of the picture's height. Warm lamplight, a dark window with one small lit window of the house next door far away in it, and the round, horned shadow of somebody sitting in that window, very small. The middle and the right are empty and clear."
+
+[[drawing]]
+id = "fridge"
+size = "1536x1024"
+ask = "PROP SHEET, 2 drawings side by side in one row, the same scale, with an empty margin: one big, old, round-cornered refrigerator, cream-colored and pale blue, dented, with a chrome handle and no brand, seen from the front, turned slightly to the left: 1 shut; 2 its small upper freezer door wide open, thick with frost and icicles, inside it bags of frozen peas, a frozen boot and an ice tray stuck fast, cold mist rolling out. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "tug"
+size = "1536x1024"
+refs = ["fetch"]
+ask = "ANIMATION SHEET: the character of drawing 1 of the attached sheet (the one who pulls at a metal ice cube tray), again, with the same clothes, the same thick mustard-yellow mittens (rounded, one thumb, no separate fingers), exactly two arms and two legs. 2 drawings side by side in one row, the same scale, seen from the side, facing right, one foot braced up high in front: 1 pulling with both mittens at the near end of the tray, face dark with effort; 2 the same, leaning back much further, arms stretched long like elastic, eyes popping. The tray is ONE single long gray metal ice cube tray, seen from slightly above, level, and it is drawn WHOLE: its far end, on the right, is clearly visible, rounded, closed and outlined in ink like the rest, with a lump of white frost and small icicles on it, and beyond it is a wide empty green margin. Nothing is cut off anywhere, and nothing touches the edge of its cell. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "nextwindow"
+size = "1536x1024"
+refs = ["counter"]
+ask = "BACKGROUND PAINTING only, with no people and no characters: rich gouache, painterly, no ink outlines, by the same painter as the attached kitchen. Night. We look straight and level into ONE large window of the small house next door, from outside: the window is plain, wide, without any bars or curtains across it, its wooden frame painted white and a little peeling, with a broad flat windowsill, and it fills the middle two thirds of the picture. Around it is a dark wooden wall with a few autumn vines. Inside is an untidy, lonely, dark little room, lit only by the cold blue light of a screen that is out of sight below the sill: a bookshelf, a coat on a hook with a red woolly hat with a bobble on it, one mug, one chair. The middle of the window is empty, for a figure. Quiet, a bit sad, and kind."
+
+[[drawing]]
+id = "neighbor"
+size = "1536x1024"
+refs = ["guestin"]
+ask = "ANIMATION SHEET: the big, shy, middle-aged red demon of the attached sheet, with the same face, half-moon reading glasses, dark untidy hair, pointed ears, gray-brown cardigan and white shirt, but WITHOUT the woolly hat, so that his two short blunt horns show. He is lit from below by a cold blue screen. Seen from the front, from the waist up. 4 drawings in a strict grid of 2 columns and 2 rows, read left to right, then the second row, the same scale in each cell, inside its cell with an empty margin, never touching a neighbor: 1 he rests his chin on one closed fist and looks at us with a small wistful smile, his other arm out of sight; 2 he has noticed that he has been seen: bolt upright, eyes huge, mouth a tiny o, no hands in sight; 3 he has ducked: only the top of his hair, his two horns and his two round eyes over the rim of his glasses, nothing below the eyes; 4 still ducked, only hair and horns, no eyes, and beside them ONE raised open hand, with exactly four fingers and one thumb, in a shy little wave. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "wave"
+size = "1536x1024"
+refs = ["fetch"]
+ask = "ANIMATION SHEET: only the raised arm of the attached character, seen from behind, coming straight up from the bottom edge of its cell: a dark teal puffy sleeve and a thick mustard-yellow mitten (rounded, one thumb, no separate fingers), waving hello. Nothing else of the character. 2 drawings side by side in one row, the same scale, with an empty margin at the sides and above: 1 leaning to the left; 2 leaning to the right. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "downed"
+size = "1536x1024"
+refs = ["chandelier"]
+ask = "ANIMATION SHEET: the attached iron ring chandelier, the same design, color and line, AFTER IT HAS FALLEN and crashed onto a stone floor. Its chain has snapped and is no longer pulled by anything, so it must never stand straight up. 3 drawings side by side in ONE row of 3 cells, read left to right, the same scale and the same chandelier in each, its underside at the same height, everything inside its cell with a wide empty margin, never touching a neighbor: 1 the moment of the crash: the ring lands a little squashed, candles hopping out of their cups, and above it the short broken length of chain is loose in the air in a slack S-shaped curve, its last link open; 2 the chain is falling over to the right in a limp arc, links tumbling over the ring; 3 at rest: the chain lies in a limp heap, draped over the middle of the ring and down its right side onto the floor, with the broken last link on the floor; the candles lean every way, three are out and smoke a little, the others still burn. Nothing at all stands up above the ring's hub in drawing 3. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "fetch"
+size = "1536x1024"
+refs = ["human", "indoors"]
+ask = "ANIMATION SHEET: the same character in striped turquoise and orange SOCKS, no shoes, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor. The character's hands are always in the thick mustard-yellow mittens (a rounded mitten with one thumb, no separate fingers), exactly two arms and two legs. : 1 seen from the side, facing right, pulling with both mittens and all their weight at a metal ice cube tray that is stuck to something out of the cell on the right, one foot braced up high in front, face dark with effort; 2 flying backward to the left with the tray in both mittens, ice cubes bursting out of it in all directions, mouth wide open; 3 sliding to the LEFT over a floor, standing in socks on two ice cubes like a skater, knees bent, holding out an empty blue bowl, terrified; 4 the same, leaning far back to the other side on one leg, catching ice cubes in the bowl, tongue out; 5 sitting on the floor in a puddle, tray upside down on the hat, shivering, one ice cube balanced on the nose; 6 standing proudly, holding up a blue bowl full of ice cubes in both mittens. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "cubes"
+size = "1536x1024"
+ask = "PROP SHEET: ice cubes, clear pale blue-white with ink outlines, 3 drawings in a strict grid of 3 columns and 1 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 a burst of about twelve ice cubes flying in all directions; 2 five ice cubes falling; 3 four ice cubes sliding on the floor with a little melted water. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "sheet"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "PAINTING that fills the whole picture, in the style of an animated film's drawing: very close, lying on a wooden table, a sheet of slightly crumpled paper on which somebody who draws badly but with great love has drawn, in colored pencil, the red demon of the attached sheet as they would like him to be: gigantic muscles, a tiny waist, a heroic jaw, his cloak on fire, a huge sword, standing on a mountain of defeated dragons, a shining star above him, and in one corner a small heart with a face. A brown ring from a mug, chip crumbs. No writing at all."
+
+[[drawing]]
+id = "snoop"
+size = "1536x1024"
+refs = ["company"]
+ask = "ANIMATION SHEET: the three friends of the attached picture at the same round table, 2 drawings in a strict grid of 2 columns and 1 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 all three bend over one sheet of paper and look at it, deeply moved: the bearded one is weeping into his beard, the crowned one has both eyebrows up, the game master smiles; 2 caught: all three sit bolt upright and look in three different directions, whistling, very innocent, the paper gone, only one corner of it sticks out of the game master's collar. They are all adults with correct human anatomy. Their hands stay out of sight: under the table, or completely inside long woolen sleeves that cover the fingers. No one has an extra arm. Nobody wears green. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+edit_refs = ["friends"]
+edit = "The FIRST attached picture again, EXACTLY: the same people in the same places at the same size with the same poses, faces and clothes, the same table and things, the same number of drawings in the same places, the same empty margins, the same perfectly flat pure bright green background (#00FF00). Only this is changed: the lanky person in the navy blue hooded sweatshirt (who had black hair, a long pointed nose and a yellow paper crown) is now the person at the RIGHT of the second attached picture: short curly COPPER-BLOND hair, a round button nose, freckles, big ears, and a dented steel kitchen COLANDER upside down on the head as a helmet, its two handles sticking out at the sides. The pose, the size, the place and the expression stay what they were (in each of the drawings). No crown is left anywhere in the picture. Nobody has black hair. Every hand that can be seen has four fingers and one thumb."
+
+[[drawing]]
+id = "ramp"
+size = "1536x1024"
+refs = ["corridor"]
+ask = "BACKGROUND PAINTING only, with no characters: rich gouache, painterly, no ink outlines. Inside a great castle at night: a very wide, long, gently sloping way goes across the picture from the lower left up to the middle right, and it is impossible to say whether it is a ramp or a staircase: its steps are extremely low and worn round. The level stone floor at the bottom, at seven eighths of the picture's height, is wide, empty and clear. Behind it a tall purple stone wall with pointed windows with moonlight, one painting in a gold frame that hangs crooked, showing only a dark landscape, and torches. Purple and teal shadows, warm torchlight. The middle is empty and clear."
+
+[[drawing]]
+id = "guard"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET of one short, fat demon guard in the same inked style as the attached sheet, mustard-yellow skin, an iron pot of a helmet much too large, one tusk, a red nose, a rusty breastplate, four-fingered hands in mittens of chain mail, holding a crossbow; seen from the side, facing LEFT, 3 drawings in a strict grid of 3 columns and 1 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 frozen in the middle of a sneeze that hasn't come out: head back, mouth open, eyes shut, nostrils enormous, standing on tiptoe; 2 the sneeze: bent double, a mighty blast of air and drops to the left, helmet flying off; 3 embarrassed, blowing his nose in a lace handkerchief. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "arrow"
+size = "1536x1024"
+ask = "PROP, one drawing: one cartoon arrow lying exactly level, pointing to the LEFT, seen from the side, a big iron point, a wooden shaft, three red feathers, with an empty margin all round. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "stroll"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 cowering, arms over his head, one eye carefully opening; 2 strolling to the right, hands clasped behind his back, looking about with interest, whistling; 3 seen from the side, facing right, on tiptoe, turning something small and invisible in the air in front of him with the finger and thumb of one hand, tongue between his teeth; 4 seen from the side, facing right, holding out a lace handkerchief at arm's length with two fingers and an expression of great distaste; 5 leaning against nothing, legs crossed, eating chips from a small bag, very pleased; 6 ducking low, hands on his horns, looking up. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "pinned"
+size = "1536x1024"
+refs = ["lord-b", "chandelier"]
+ask = "ANIMATION SHEET, 2 drawings side by side in one row, the same scale, with an empty margin: 1 the same character standing flat against an invisible wall, facing us, arms spread, on tiptoe, his cloak and collar pinned out wide by twelve arrows with red feathers that stick all round his outline and touch him nowhere, not one between his fingers missing, sweating; 2 the same character sitting on the floor in the middle of a big fallen iron chandelier with candles that has come down over him like a collar, arms pressed to his sides, one lit candle on each horn, insulted. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "quarrel"
+size = "1536x1024"
+refs = ["company"]
+ask = "ANIMATION SHEET: the friends of the attached picture at the same round table, 2 drawings in a strict grid of 2 columns and 1 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 the enormous bearded one and the lanky crowned one lean over the table nose to nose, each furious, mouths open, each with a thick open rule book standing before him; between them the game master has let her forehead sink onto the table; dice and chips in the air; 2 all three bend over one of the books, and all have understood that the other one was right: the bearded one looks smug, the crowned one looks at the ceiling. The books have only gray lines for text. They are all adults with correct human anatomy. Their hands stay out of sight: under the table, or completely inside long woolen sleeves that cover the fingers. No one has an extra arm. Nobody wears green. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+edit_refs = ["friends"]
+edit = "The FIRST attached picture again, EXACTLY: the same people in the same places at the same size with the same poses, faces and clothes, the same table and things, the same number of drawings in the same places, the same empty margins, the same perfectly flat pure bright green background (#00FF00). Only this is changed: the lanky person in the navy blue hooded sweatshirt (who had black hair, a long pointed nose and a yellow paper crown) is now the person at the RIGHT of the second attached picture: short curly COPPER-BLOND hair, a round button nose, freckles, big ears, and a dented steel kitchen COLANDER upside down on the head as a helmet, its two handles sticking out at the sides. The pose, the size, the place and the expression stay what they were (in each of the drawings). No crown is left anywhere in the picture. Nobody has black hair. Every hand that can be seen has four fingers and one thumb."
+
+[[drawing]]
+id = "sketch"
+size = "1536x1024"
+ask = "PAINTING of a drawing: a sheet of cream-colored graph paper with a fine pale blue grid that fills the whole picture, and on it, drawn in soft gray pencil by somebody with a ruler and no patience, a long castle corridor seen exactly from the side: a floor line at five sixths of the picture's height running right across from edge to edge, above it stone blocks, pointed windows, torches and a few doors, all only in pencil lines with a little shading and smudges. No figures, no writing, no color. The left and right edges must be able to join on."
+
+[[drawing]]
+id = "rubber"
+size = "1536x1024"
+refs = ["sleeve"]
+ask = "PROP, one drawing: a gigantic pink and gray school eraser, worn round at one corner, held from above by a very wide purple velvet bathrobe sleeve that comes straight down out of the top edge of the picture and hides the hand completely: no fingers and no skin to be seen. Little gray crumbs of rubber fall from it. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "rubbed"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character, 3 drawings in a strict grid of 3 columns and 1 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 running to the right in panic and looking back, while his cloak's end, his tail and one leg are already missing, as if they had been rubbed out: their edges are smudged gray pencil; 2 only his horns, his eyes with raised eyebrows, his mustache and his two gloved hands are left, floating in their right places, deeply insulted; 3 only the mustache is left. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "nofloor"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 standing in mid-air, feeling downward with the tip of one boot, suspicious; 2 seen from the front, looking straight up and out at US with his mouth open: he has noticed somebody; 3 hugging a giant yellow pencil, twice as tall as he is, that stands upright; 4 seen from the side, facing right, holding the giant pencil under his arm like a lance and drawing in the air with great strokes, tongue out; 5 seen from behind, bowing politely before opening something, one hand on an invisible doorknob; 6 giving US a small, secret, grateful bow with one hand on his heart. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "pencil"
+size = "1536x1024"
+ask = "PROP, one drawing: a giant yellow hexagonal pencil with a pink eraser at its end, lying exactly level, its sharp point to the right, no writing, with an empty margin all round. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "drawndoor"
+size = "1536x1024"
+ask = "PROP SHEET, 2 drawings side by side in one row, the same scale, with an empty margin: a plain, ordinary, small wooden door in a plain frame, as somebody would draw it who can't draw, in thick gray pencil lines filled in with white: 1 shut, with a round doorknob; 2 open, and through it, painted in warm full color, a dark castle passage with torchlight. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "watcher-tap"
+size = "1536x1024"
+refs = ["watcher"]
+ask = "Not in the inked style: painted softly and realistically without ink outlines, exactly like the attached picture of the demon: the same demon, the same head and shoulders, light, framing and size, in a GRID of 3 columns and 2 rows on a perfectly flat pure black background, centered in each cell, facing us. His visible hand has one thumb and four fingers, no more and no fewer: 1 leaning close, worried; 2 leaning close, his right forefinger raised, about to tap on the glass before him; 3 the same, the fingertip pressed flat against the glass; 4 pointing with that forefinger to the RIGHT side of the picture, eyebrows up, hopeful; 5 very surprised and very happy: somebody has seen him; 6 a small shy wave with that hand beside his cheek."
+
+[[drawing]]
+id = "chapel"
+size = "1536x1024"
+ask = "BACKGROUND PAINTING only, with no characters: rich gouache, painterly, no ink outlines. The loveliest room in the world, and something is odd about it: a high white and gold chapel seen from the front, with three tall stained-glass windows in rose, sky blue and gold with only patterns in them, soft morning light, lilies, marble floor. But the tall golden shelves along both walls are full, in perfect order, of things that people have lent to somebody and never got back: umbrellas, single socks, spoons, garden shears, library books with blank backs, casserole dishes, hundreds of ballpoint pens in crystal vases. The floor, at seven eighths of the picture's height, and the whole middle are empty and clear."
+
+[[drawing]]
+id = "rival"
+size = "1536x1024"
+refs = ["angel", "pen"]
+ask = "ANIMATION SHEET: the angel of the attached model sheet, always with exactly the same small serene smile, seen from the side, facing LEFT, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor. Her hands are slender, correct human hands: one thumb and four fingers each, never more or fewer. : 1 standing gracefully, a blue and gold ballpoint pen in one raised hand, nibbling at its end; 2 holding a big gold-plated office stapler in both hands like a weapon, arm outstretched, firing staples to the left; 3 swinging a gigantic wooden rubber stamp, as big as herself, over her head with both hands; 4 drawing an endless strip of clear sticky tape like a whip out of her sleeve; 5 one hand before her mouth, laughing without a sound, eyes closed; 6 terrible and radiant: hovering, wings spread wide, hair and halo burning with emerald-blue and sky-blue flames round a white heart, the pen raised like a sword in one hand. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. The flames are blue rather than green. "
+
+[[drawing]]
+id = "upset"
+size = "1536x1024"
+refs = ["angel"]
+ask = "ANIMATION SHEET: the same angel, still with exactly the same small serene smile, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor. Her hands are slender, correct human hands: one thumb and four fingers each, never more or fewer. : 1 seen from the side, facing left, losing her balance backward, arms out, eyebrows raised a very little; 2 upside down in the air, her gown modestly held together by its own long hem round her ankles, sleeves hanging down and open, small things beginning to fall out of them; 3 the same, a flood of things pours out of both sleeves: umbrellas, pens, spoons, a sock, a garden gnome, a library book, a teapot; 4 sitting on the floor in a great heap of those things, halo hanging over one ear, hands folded in her lap; 5 the same, pointing at the heap and shaking her head: none of it is hers; 6 seen from behind, walking away to the right on tiptoe with an umbrella hidden behind her back. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "lent"
+size = "1536x1024"
+ask = "PROP SHEET of borrowed things, 9 drawings in a strict grid of 3 columns and 3 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 a closed red umbrella; 2 one striped sock; 3 a thick old library book, no writing; 4 a bunch of seven different ballpoint pens; 5 a big soup spoon; 6 a garden gnome with a red cap; 7 a blue teapot; 8 an open yellow umbrella; 9 a casserole dish with a lid. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "stamped"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 flattened like a sheet of paper on the floor, seen from above and the side, with one big round red ink mark on him that has no writing in it; 2 standing, still flat as a sheet of paper, bent at the corner, the red ring on his face, arms folded; 3 wrapped up as a neat parcel in clear sticky tape with a gold ribbon and a bow, only his head and boots sticking out, furious; 4 stuck to the floor by his cloak, which is fastened down with a row of big staples behind him, pulling with all his might; 5 jumping aside with drawn-in stomach, on tiptoe; 6 holding up a wooden ruler like a sword, very brave, knees knocking. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "trip"
+size = "1536x1024"
+refs = ["lord-b"]
+ask = "ANIMATION SHEET: the same character, seen from the side, facing right, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 striding forward heroically with one finger raised, about to say something great; 2 his front boot has stepped on the hem of his own cloak, his face shows that he knows; 3 falling forward, arms whirling, leaning at an impossible angle; 4 flying level through the air, head first, like an arrow, screaming; 5 a wild tumbling ball of cloak, horns, boots and arms; 6 lying on his stomach on the floor, chin on the ground, one arm stretched straight up with an open hand. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "dare"
+size = "1536x1024"
+refs = ["party", "boy"]
+ask = "ONE finished drawing that fills the width of the picture, whole, with an empty margin all round. The attached first picture again, the same four adults in the same places, the same round table and things, the same size and position, and one change: in the middle, between the game master and the bearded one, the little boy of the second attached picture (blue pajamas, folded gray paper crown) stands on a chair, so that he is as tall as they are. He holds a big black-green twenty-sided die with gold edges high over his head in both hands, beaming. All four adults lean away from him as if it might go off, horrified and full of hope. The cat watches. The adults have correct human anatomy, their hands out of sight: under the table, behind the cardboard screen, or completely inside long woolen sleeves. The boy has exactly two arms and two correct small hands with one thumb and four fingers each. Nobody wears green, except that the jacket of the one in the mustard-yellow hat stays dark TEAL (#1F6B60). Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+edit_refs = ["friends", "boy"]
+edit = "The FIRST attached picture again, EXACTLY: the same people in the same places at the same size with the same poses, faces and clothes, the same table and things, the same number of drawings in the same places, the same empty margins, the same perfectly flat pure bright green background (#00FF00). Only this is changed: the lanky person in the navy blue hooded sweatshirt (who had black hair, a long pointed nose and a yellow paper crown) is now the person at the RIGHT of the second attached picture: short curly COPPER-BLOND hair, a round button nose, freckles, big ears, and a dented steel kitchen COLANDER upside down on the head as a helmet, its two handles sticking out at the sides. The pose, the size, the place and the expression stay what they were. The little boy in the blue pajamas (who had black hair and a folded gray paper crown) is now the little boy of the third attached picture: messy COPPER-BLOND curls, a round button nose, freckles, and a small dented steel STRAINER, full of holes, upside down on his head as a helmet, its long handle sticking out to one side. His pose, size, place and expression stay what they were. No crown is left anywhere in the picture. Nobody has black hair. Every hand that can be seen has four fingers and one thumb."
+
+[[drawing]]
+id = "dread"
+size = "1536x1024"
+refs = ["party", "boy"]
+ask = "ONE finished drawing that fills the width of the picture, whole, with an empty margin all round. The attached first picture again, the same four adults in the same places, the same round table and things, the same size and position, and one change: in the middle, between the game master and the bearded one, the little boy of the second attached picture (blue pajamas, folded gray paper crown) stands on a chair, so that he is as tall as they are. The big black-green twenty-sided die lies on the table in front, and everybody, the boy too, stares at it in complete silence, eyes enormous, mouths small. The boy's hands are over his own mouth. The cat stares as well. The adults have correct human anatomy, their hands out of sight: under the table, behind the cardboard screen, or completely inside long woolen sleeves. The boy has exactly two arms and two correct small hands with one thumb and four fingers each. Nobody wears green, except that the jacket of the one in the mustard-yellow hat stays dark TEAL (#1F6B60). Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+edit_refs = ["friends", "boy"]
+edit = "The FIRST attached picture again, EXACTLY: the same people in the same places at the same size with the same poses, faces and clothes, the same table and things, the same number of drawings in the same places, the same empty margins, the same perfectly flat pure bright green background (#00FF00). Only this is changed: the lanky person in the navy blue hooded sweatshirt (who had black hair, a long pointed nose and a yellow paper crown) is now the person at the RIGHT of the second attached picture: short curly COPPER-BLOND hair, a round button nose, freckles, big ears, and a dented steel kitchen COLANDER upside down on the head as a helmet, its two handles sticking out at the sides. The pose, the size, the place and the expression stay what they were. The little boy in the blue pajamas (who had black hair and a folded gray paper crown) is now the little boy of the third attached picture: messy COPPER-BLOND curls, a round button nose, freckles, and a small dented steel STRAINER, full of holes, upside down on his head as a helmet, its long handle sticking out to one side. His pose, size, place and expression stay what they were. No crown is left anywhere in the picture. Nobody has black hair. Every hand that can be seen has four fingers and one thumb."
+
+[[drawing]]
+id = "triumphant"
+size = "1536x1024"
+refs = ["party", "boy"]
+ask = "ONE finished drawing that fills the width of the picture, whole, with an empty margin all round. The attached first picture again, the same four adults in the same places, the same round table and things, the same size and position, and one change: in the middle, between the game master and the bearded one, the little boy of the second attached picture (blue pajamas, folded gray paper crown) stands on a chair, so that he is as tall as they are. Everybody has jumped up and cheers with mouths wide open and tears of joy; the boy, arms in the air, is cheered by all; chips fly; the cat's fur stands on end. The adults have correct human anatomy, their hands out of sight: under the table, behind the cardboard screen, or completely inside long woolen sleeves. The boy has exactly two arms and two correct small hands with one thumb and four fingers each. Nobody wears green, except that the jacket of the one in the mustard-yellow hat stays dark TEAL (#1F6B60). Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+edit_refs = ["friends", "boy"]
+edit = "The FIRST attached picture again, EXACTLY: the same people in the same places at the same size with the same poses, faces and clothes, the same table and things, the same number of drawings in the same places, the same empty margins, the same perfectly flat pure bright green background (#00FF00). Only this is changed: the lanky person in the navy blue hooded sweatshirt (who had black hair, a long pointed nose and a yellow paper crown) is now the person at the RIGHT of the second attached picture: short curly COPPER-BLOND hair, a round button nose, freckles, big ears, and a dented steel kitchen COLANDER upside down on the head as a helmet, its two handles sticking out at the sides. The pose, the size, the place and the expression stay what they were. The little boy in the blue pajamas (who had black hair and a folded gray paper crown) is now the little boy of the third attached picture: messy COPPER-BLOND curls, a round button nose, freckles, and a small dented steel STRAINER, full of holes, upside down on his head as a helmet, its long handle sticking out to one side. His pose, size, place and expression stay what they were. No crown is left anywhere in the picture. Nobody has black hair. Every hand that can be seen has four fingers and one thumb."
+
+[[drawing]]
+id = "guestcar"
+size = "1536x1024"
+refs = ["guest", "car"]
+ask = "ANIMATION SHEET: the shy demon of the first attached model sheet, in his wine-red woolly hat, sitting in a car that is much too small for him, a tiny, very old, round, wine-red car, open at the top, seen from the side, facing RIGHT, his knees at his ears, both hands on the wheel, shoulders over the sides. The driver and the car together, as in the second attached sheet. 3 drawings in a strict grid of 3 columns and 1 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 driving at walking pace, staring straight ahead, sweating with concentration; 2 looking back over his shoulder to the left, driving backward very carefully; 3 parked, both hands still on the wheel, eyes shut, letting out a long breath. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "guestcarry"
+size = "1536x1024"
+refs = ["guest", "load"]
+ask = "ANIMATION SHEET: the shy demon of the attached model sheet in his wine-red woolly hat, seen from the side, facing RIGHT, carrying in both arms a stack that reaches up to his nose: a big homemade casserole, two books, a bag of chips, and on top a small potted plant with a bow. 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 walking on tiptoe, one leg forward; 2 walking on tiptoe, the other leg forward; 3 the whole stack leans dangerously to the right, his eyes huge; 4 he has caught it: leaning far to the left on one leg, the stack held, tongue out; 5 standing quite still, looking up at something tall in front of him, swallowing hard; 6 stretching his neck and pressing something with the tip of his big nose, eyes shut. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "guestin"
+size = "1536x1024"
+refs = ["guest", "tabby"]
+ask = "ANIMATION SHEET: the shy demon of the attached model sheet in his wine-red woolly hat, now without shoes, in gray socks with one hole in them, 6 drawings in a strict grid of 3 columns and 2 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor. His hands have one thumb and four fingers each, never more or fewer: 1 standing, facing right, holding his hat on with both hands, smiling desperately; 2 one hand raised in a small shy wave; 3 bending down politely to ask something small in front of him for permission, hands on his knees; 4 sitting very carefully on the edge of a small three-legged wooden stool, seen from the front, hands on his knees, back straight, holding his breath; 5 the same, with a fluffy orange tabby cat asleep on his lap, not daring to move, happier than anybody has ever been; 6 the same with the cat, holding up a blue and gold ballpoint pen in his right hand, a card on his knee, thinking. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "fled"
+size = "1536x1024"
+refs = ["guest"]
+ask = "ANIMATION SHEET: the shy demon of the attached model sheet in his wine-red woolly hat, 3 drawings in a strict grid of 3 columns and 1 rows, read left to right, then the next row, the same scale in each cell, whole inside its cell with an empty margin, never touching a neighbor: 1 running away to the LEFT in a panic, hat bouncing, books and a casserole flying behind him; 2 hiding behind a small potted plant that hides nothing of him; 3 peeking out over the edge of a gray-brown blanket which he has pulled up to his eyes, only hat, eyes, glasses and fingers to be seen, with four fingers of each hand on the edge. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "five"
+size = "1536x1024"
+refs = ["party", "guest", "boy"]
+ask = "ONE finished drawing that fills the width of the picture, whole, with an empty margin all round. The attached first picture again, the same four people at the same round table with the same things, in the same style, moved a little closer together, and at the right, where there is now room, sits a FIFTH: the shy demon of the second attached picture in his wine-red woolly hat with two bumps, cardigan and glasses, much too large for his small stool, with the orange tabby cat asleep on his lap. He is showing them a small white card, with nothing on it that can be read, and holds a blue and gold pen. All four look at the card with raised eyebrows, amazed and delighted. The little boy of the third attached picture is asleep on the table with his head on his arms and his paper crown over one eye. The adults have correct human anatomy, their hands out of sight in long sleeves, in mittens, or under the table; the demon's hands have one thumb and four fingers each. Nobody has an extra arm. Nobody wears green, except that the jacket of the one in the mustard-yellow hat stays dark TEAL (#1F6B60). Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+edit_refs = ["friends", "boy"]
+edit = "The FIRST attached picture again, EXACTLY: the same people in the same places at the same size with the same poses, faces and clothes, the same table and things, the same number of drawings in the same places, the same empty margins, the same perfectly flat pure bright green background (#00FF00). Only this is changed: the lanky person in the navy blue hooded sweatshirt (who had black hair, a long pointed nose and a yellow paper crown) is now the person at the RIGHT of the second attached picture: short curly COPPER-BLOND hair, a round button nose, freckles, big ears, and a dented steel kitchen COLANDER upside down on the head as a helmet, its two handles sticking out at the sides. The pose, the size, the place and the expression stay what they were. The little boy in the blue pajamas (who had black hair and a folded gray paper crown) is now the little boy of the third attached picture: messy COPPER-BLOND curls, a round button nose, freckles, and a small dented steel STRAINER, full of holes, upside down on his head as a helmet, its long handle sticking out to one side. His pose, size, place and expression stay what they were. No crown is left anywhere in the picture. Nobody has black hair. Every hand that can be seen has four fingers and one thumb."
+
+[[drawing]]
+id = "five-roar-four"
+size = "1536x1024"
+refs = ["five"]
+ask = "Exactly the attached picture again, the same people in the same places at the same size, with only faces and poses changed: all five, the demon too, throw back their heads and laugh until they cry; his woolly hat has slipped back and shows his two short horns, and nobody minds; the boy sleeps on; the cat has opened one eye. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "five-roar-two"
+size = "1536x1024"
+refs = ["five-roar-four"]
+ask = "Exactly the attached picture again: the same people in the same places at the same size, the same laughing faces, tears, clothes, table, cat and sleeping boy, with ONE correction: the big person with the red beard and the orange zigzag sweater no longer shows any hands at all. Both arms simply go down at the sides, and the hands are out of sight behind the cardboard screen; where the hands were there is only the orange sweater with its zigzags. Everybody else's hands stay exactly as they are. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+
+[[drawing]]
+id = "five-roar"
+size = "1536x1024"
+refs = ["five-roar-two"]
+ask = "Exactly the attached picture again: the same people in the same places at the same size, the same laughing faces, tears, clothes, table, cat and sleeping boy, with ONE correction: the older friend with the long silver braid and the plum cardigan no longer shows any hand, wrist or bracelet. Both arms go down at the sides and the hands are out of sight behind the table; where the hand was there is only the plum cardigan, the cream collar and the braid. Everybody else stays exactly as they are. Perfectly flat pure bright green (#00FF00) background, no shadows on it, no lines between the cells. Nothing in the drawings is green."
+edit_refs = ["friends", "boy"]
+edit = "The FIRST attached picture again, EXACTLY: the same people in the same places at the same size with the same poses, faces and clothes, the same table and things, the same number of drawings in the same places, the same empty margins, the same perfectly flat pure bright green background (#00FF00). Only this is changed: the lanky person in the navy blue hooded sweatshirt (who had black hair, a long pointed nose and a yellow paper crown) is now the person at the RIGHT of the second attached picture: short curly COPPER-BLOND hair, a round button nose, freckles, big ears, and a dented steel kitchen COLANDER upside down on the head as a helmet, its two handles sticking out at the sides. The pose, the size, the place and the expression stay what they were. The little boy in the blue pajamas (who had black hair and a folded gray paper crown) is now the little boy of the third attached picture: messy COPPER-BLOND curls, a round button nose, freckles, and a small dented steel STRAINER, full of holes, upside down on his head as a helmet, its long handle sticking out to one side. His pose, size, place and expression stay what they were. No crown is left anywhere in the picture. Nobody has black hair. Every hand that can be seen has four fingers and one thumb."
+
+[[drawing]]
+id = "room"
+size = "1536x1024"
+refs = ["counter"]
+ask = "BACKGROUND PAINTING only, with no characters: rich gouache, painterly, no ink outlines, as the attached picture. A shy person's tidy, lonely living room late in the evening, almost dark: at the left, on a low cabinet, a big old television set seen from the side, just switched off, its screen turned away from us, one last faint blue glimmer on the wall; before it one worn armchair with a knitted blanket and one mug on the arm; one plate, one lamp that is not lit. In the middle of the back wall a wide window with the curtains drawn back, and through it, near and bright and golden in the blue night, the kitchen window of the little house next door. At the right the front door with a coat hook and one wine-red scarf. A bare wooden floor in front, its middle at seven eighths of the picture's height, empty and clear. Everything is large and heavy and has been mended with care. Cool blue shadows, and one long warm patch of the neighbors' light on the floor."
